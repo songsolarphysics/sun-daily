@@ -1,35 +1,24 @@
 {
-  "source": "aia_closeup",
-  "title": "Coronal jet",
-  "t_start": "2020-12-03T09:29:15",
-  "t_end": "2020-12-03T10:18:09",
+  "source": "eui_hri",
+  "title": "Fast Wind campaign, seen from 0.30 au",
+  "t_start": "2026-08-21T10:42:18",
+  "t_end": "2026-08-21T11:27:18",
   "event": {
-    "type": "CJ",
-    "catalog": "HEK / Joten Okamoto",
-    "id": "SOL2020-12-03T09:37:15L251C114",
-    "start": "2020-12-03T09:37:15",
-    "peak": "2020-12-03T09:52:42",
-    "end": "2020-12-03T10:08:09",
-    "goes_class": null,
-    "ar": null,
-    "hpc_x": -639.2,
-    "hpc_y": -415.6,
-    "hgs_lon": -46.200881,
-    "hgs_lat": -24.827771,
-    "description": "AR 12790 has a small sunspot. This region had an M-class flare at the east limb, and was expected to have more large flares. However, no flare more than C-class took place in the following two weeks.\nThis is a small activity in this AR. First, a small twisting ejecta can be seen in the bottom-right "
+    "type": "OBS",
+    "catalog": "Solar Orbiter Archive (SOAR)",
+    "id": "eui_hri:2026-08-21T10:30:00",
+    "start": "2026-08-21T10:30:00",
+    "end": "2026-08-21T11:29:50",
+    "peak": "2026-08-21T11:04:48",
+    "frames_in_archive": 360,
+    "native_cadence_s": 10.0,
+    "soop": "L_SMALL_HRES_HCAD_Fast-Wind"
   },
   "params": {
-    "wavelength": 304,
-    "cadence_s": 12,
-    "fov_arcsec": 300.0,
-    "center_hpc": [
-      -639.2,
-      -415.6
-    ],
-    "t_ref": "2020-12-03T09:52:42",
-    "tracking": true
+    "descriptor": "eui-hrieuv174-image",
+    "stride": 1
   },
-  "reason": "drawn from HEK coronal jets in a random window of the SDO era",
-  "date": "2026-11-28",
-  "seed": 20261128
+  "reason": "drawn from 435 continuous HRI_EUV sequences in the archive",
+  "date": "2026-11-29",
+  "seed": 20261129
 }

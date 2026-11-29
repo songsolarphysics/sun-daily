@@ -1,16 +1,16 @@
 {
  "ok": true,
- "date": "2026-11-28",
- "seed": 20261128,
- "started": "2026-11-28T08:08:41",
- "source": "aia_closeup",
- "title": "Coronal jet",
- "finished": "2026-11-28T08:12:54",
+ "date": "2026-11-29",
+ "seed": 20261129,
+ "started": "2026-11-29T07:44:39",
+ "source": "eui_hri",
+ "title": "Fast Wind campaign, seen from 0.30 au",
+ "finished": "2026-11-29T07:52:41",
  "attempts": [
   {
-   "source": "aia_closeup",
+   "source": "eui_hri",
    "result": "ok",
-   "title": "Coronal jet"
+   "title": "Fast Wind campaign, seen from 0.30 au"
   }
  ]
 }
