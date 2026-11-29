@@ -1,5 +1,114 @@
 [
  {
+  "id": "2026-11-29",
+  "date": "2026-11-29",
+  "title": "Fast Wind campaign, seen from 0.30 au",
+  "caption": "High-cadence observation on 21 August 2026, with Solar Orbiter 0.30 au from the Sun. Observing plan: L_SMALL_HRES_HCAD_Fast-Wind. HRI EUV 174 Å, 1002″ field of view (217 Mm), one frame every 10 s. 45 minutes of the Sun in 14 seconds.",
+  "source": "eui_hri",
+  "source_name": "Solar Orbiter EUI/HRI",
+  "instrument": "Solar Orbiter EUI/HRI_EUV",
+  "label": "HRI_EUV 174 Å",
+  "event": {
+   "type": "OBS",
+   "catalog": "Solar Orbiter Archive (SOAR)",
+   "id": "eui_hri:2026-08-21T10:30:00",
+   "start": "2026-08-21T10:30:00",
+   "end": "2026-08-21T11:29:50",
+   "peak": "2026-08-21T11:04:48",
+   "frames_in_archive": 360,
+   "native_cadence_s": 10.0,
+   "soop": "L_SMALL_HRES_HCAD_Fast-Wind"
+  },
+  "reason": "drawn from 435 continuous HRI_EUV sequences in the archive",
+  "obs": {
+   "observer": "Solar Orbiter",
+   "dsun_au": 0.299,
+   "t_start": "2026-08-21T10:42:24",
+   "t_end": "2026-08-21T11:27:14",
+   "frames": 270,
+   "cadence_s": 10.0,
+   "span_min": 44.8,
+   "fov_arcsec": [
+    1001.7,
+    1003.7
+   ],
+   "fov_mm": [
+    216.9,
+    217.4
+   ],
+   "km_per_px": 213.1,
+   "center_hpc": [
+    55.9,
+    -1350.6
+   ],
+   "roll_deg": 16.19
+  },
+  "clip": {
+   "file": "clips/2026-11-29.mp4",
+   "poster": "posters/2026-11-29.jpg",
+   "width": 1078,
+   "height": 1080,
+   "fps": 19,
+   "duration_s": 14.21,
+   "size_bytes": 7431088,
+   "speedup": 189,
+   "scaling": {
+    "stretch": "asinh",
+    "asinh_a": 0.05,
+    "flare_capped": false,
+    "vmin": 120.47,
+    "vmax": 1804.7129,
+    "percentiles": [
+     1.0,
+     99.9
+    ],
+    "cmap": "solar orbiterhri_euv174"
+   },
+   "archived": false
+  },
+  "links": {
+   "soar": "https://soar.esac.esa.int/soar/"
+  },
+  "recipe": {
+   "ticket": "tickets/2026-11-29.json",
+   "command": "sundaily fetch 2026-11-29"
+  },
+  "qc": {
+   "frames": 270,
+   "gaps": 0,
+   "longest_gap_s": 10.3,
+   "brightness_jump_median": 0.0004,
+   "brightness_jump_max": 0.003,
+   "nan_fraction_max": 0.0
+  },
+  "notes": {
+   "stabilisation": {
+    "frames": 270,
+    "rms_step_px": 0.544,
+    "total_drift_px": [
+     -2.4,
+     -1.5
+    ],
+    "residual_rms_step_px": 0.147,
+    "rejected_steps": 0
+   }
+  },
+  "pipeline": {
+   "version": "0.1.0",
+   "sha": "c6c55ff",
+   "run_url": "https://github.com/songsolarphysics/sun-daily/actions/runs/46239317743",
+   "generated": "2026-11-29T07:52:41"
+  },
+  "download": {
+   "files": 270,
+   "bytes": 1533579840
+  },
+  "timing_s": {
+   "fetch": 354,
+   "process": 128
+  }
+ },
+ {
   "id": "2026-11-28",
   "date": "2026-11-28",
   "title": "Coronal jet",
