@@ -1,0 +1,6 @@
+08:45:19 INFO    sun-daily 0.1.0  date 2026-11-30  seed 20261130  order ['aia_synoptic', 'aia_closeup', 'eui_hri']
+08:45:21 INFO    HEK draw 1: 2024-09-15 +60d  22 flares >= M5.0
+08:45:21 INFO    ticket: M5.3 flare, full disk | 2024-11-06T13:58:00 -> 2024-11-06T16:58:00 | {'wavelength': 211, 'cadence_s': 120, 'center_hpc': [0.0, 0.0]}
+08:45:33 INFO    downloaded 91/91 files, 105 MB in 13s
+08:45:43 INFO    rendered 1080x1080, 91 frames at 8 fps = 11.4s, 1.1 MB
+08:45:43 INFO    done: M5.3 flare, peaking at 14:38 UT on 6 November 2024. AIA 211 Å, 2458″ field of view (1767 Mm), one frame every 120 s. 180 minutes of the Sun in 11 seconds.
