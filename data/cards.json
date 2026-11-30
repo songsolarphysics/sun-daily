@@ -1,5 +1,108 @@
 [
  {
+  "id": "2026-11-30",
+  "date": "2026-11-30",
+  "title": "M5.3 flare, full disk",
+  "caption": "M5.3 flare, peaking at 14:38 UT on 6 November 2024. AIA 211 Å, 2458″ field of view (1767 Mm), one frame every 120 s. 180 minutes of the Sun in 11 seconds.",
+  "source": "aia_synoptic",
+  "source_name": "SDO/AIA full disk",
+  "instrument": "SDO/AIA",
+  "label": "AIA 211 Å",
+  "event": {
+   "type": "FL",
+   "catalog": "HEK / SSW Latest Events",
+   "id": "SOL2024-11-06T14:27:00L358C099",
+   "start": "2024-11-06T14:27:00",
+   "peak": "2024-11-06T14:38:00",
+   "end": "2024-11-06T14:45:00",
+   "goes_class": "M5.3",
+   "ar": null,
+   "hpc_x": -955.5,
+   "hpc_y": -152.1,
+   "hgs_lon": -89.0,
+   "hgs_lat": -9.0,
+   "description": null
+  },
+  "reason": "drawn from HEK flares >= M5.0 in a random 60-day window",
+  "obs": {
+   "observer": "SDO",
+   "dsun_au": 0.991,
+   "t_start": "2024-11-06T13:57:59",
+   "t_end": "2024-11-06T16:57:59",
+   "frames": 91,
+   "cadence_s": 120.0,
+   "span_min": 180.0,
+   "fov_arcsec": [
+    2457.6,
+    2457.6
+   ],
+   "fov_mm": [
+    1766.6,
+    1766.6
+   ],
+   "km_per_px": 1725.2,
+   "center_hpc": [
+    0.0,
+    0.0
+   ],
+   "roll_deg": 0.0
+  },
+  "clip": {
+   "file": "clips/2026-11-30.mp4",
+   "poster": "posters/2026-11-30.jpg",
+   "width": 1080,
+   "height": 1080,
+   "fps": 8,
+   "duration_s": 11.38,
+   "size_bytes": 1052977,
+   "speedup": 949,
+   "scaling": {
+    "stretch": "asinh",
+    "asinh_a": 0.02,
+    "flare_capped": false,
+    "vmin": -0.0646,
+    "vmax": 1149.5316,
+    "percentiles": [
+     0.5,
+     99.95
+    ],
+    "cmap": "sdoaia211"
+   },
+   "archived": false
+  },
+  "links": {
+   "ads": "https://ui.adsabs.harvard.edu/search/q=full%3A%28%222024%20November%206%22%20OR%20%226%20November%202024%22%20OR%20%22SOL2024-11-06%22%29%20abs%3A%28flare%20OR%20eruption%20OR%20filament%20OR%20jet%29&sort=citation_count%20desc",
+   "solarmonitor": "https://solarmonitor.org/?date=20241106"
+  },
+  "recipe": {
+   "ticket": "tickets/2026-11-30.json",
+   "command": "sundaily fetch 2026-11-30"
+  },
+  "qc": {
+   "frames": 91,
+   "gaps": 0,
+   "longest_gap_s": 120.0,
+   "brightness_jump_median": 0.0005,
+   "brightness_jump_max": 0.002,
+   "nan_fraction_max": 0.0
+  },
+  "notes": {},
+  "pipeline": {
+   "version": "0.1.0",
+   "sha": "c6c55ff",
+   "run_url": "https://github.com/songsolarphysics/sun-daily/actions/runs/46384283871",
+   "generated": "2026-11-30T08:45:43"
+  },
+  "download": {
+   "files": 91,
+   "bytes": 104832000
+  },
+  "timing_s": {
+   "fetch": 13,
+   "process": 10
+  }
+ },
+ {
   "id": "2026-11-29",
   "date": "2026-11-29",
   "title": "Fast Wind campaign, seen from 0.30 au",
