@@ -1,6 +1,7 @@
-08:45:19 INFO    sun-daily 0.1.0  date 2026-11-30  seed 20261130  order ['aia_synoptic', 'aia_closeup', 'eui_hri']
-08:45:21 INFO    HEK draw 1: 2024-09-15 +60d  22 flares >= M5.0
-08:45:21 INFO    ticket: M5.3 flare, full disk | 2024-11-06T13:58:00 -> 2024-11-06T16:58:00 | {'wavelength': 211, 'cadence_s': 120, 'center_hpc': [0.0, 0.0]}
-08:45:33 INFO    downloaded 91/91 files, 105 MB in 13s
-08:45:43 INFO    rendered 1080x1080, 91 frames at 8 fps = 11.4s, 1.1 MB
-08:45:43 INFO    done: M5.3 flare, peaking at 14:38 UT on 6 November 2024. AIA 211 Å, 2458″ field of view (1767 Mm), one frame every 120 s. 180 minutes of the Sun in 11 seconds.
+16:18:57 INFO    sun-daily 0.1.0  date 2026-12-01  seed 20261201  order ['eui_hri', 'aia_synoptic', 'aia_closeup']
+16:18:57 INFO    ticket: EUI/HRI 174 Å sequence, 10 s cadence | 2023-03-28T20:43:55 -> 2023-03-28T21:28:55 | {'descriptor': 'eui-hrieuv174-image', 'stride': 2}
+16:18:58 INFO    SOAR: 270 files, 1555 MB listed
+16:25:26 INFO    downloaded 270/270 files, 1555 MB in 388s
+16:26:45 INFO    de-jitter: {'frames': 270, 'rms_step_px': 0.854, 'total_drift_px': [-9.5, 3.4], 'residual_rms_step_px': 0.204, 'rejected_steps': 0}
+16:27:07 INFO    rendered 1078x1080, 270 frames at 19 fps = 14.2s, 10.8 MB
+16:27:07 INFO    done: High-cadence observation on 28 March 2023, with Solar Orbiter 0.40 au from the Sun. Observing plan: L_SMALL_MRES_MCAD_Composition-Mosaic. HRI EUV 174 Å, 1001″ field of view (292 Mm), one frame every 10 s. 45 minutes of the Sun in 14 seconds.

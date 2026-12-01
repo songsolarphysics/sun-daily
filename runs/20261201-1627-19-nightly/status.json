@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "date": "2026-12-01",
+ "seed": 20261201,
+ "started": "2026-12-01T16:18:57",
+ "source": "eui_hri",
+ "title": "Composition Mosaic campaign, seen from 0.40 au",
+ "finished": "2026-12-01T16:27:07",
+ "attempts": [
+  {
+   "source": "eui_hri",
+   "result": "ok",
+   "title": "Composition Mosaic campaign, seen from 0.40 au"
+  }
+ ]
+}
