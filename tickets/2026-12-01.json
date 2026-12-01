@@ -1,0 +1,24 @@
+{
+  "source": "eui_hri",
+  "title": "Composition Mosaic campaign, seen from 0.40 au",
+  "t_start": "2023-03-28T20:43:55",
+  "t_end": "2023-03-28T21:28:55",
+  "event": {
+    "type": "OBS",
+    "catalog": "Solar Orbiter Archive (SOAR)",
+    "id": "eui_hri:2023-03-28T20:30:04",
+    "start": "2023-03-28T20:30:04",
+    "end": "2023-03-28T21:29:59",
+    "peak": "2023-03-28T21:06:25",
+    "frames_in_archive": 720,
+    "native_cadence_s": 5.0,
+    "soop": "L_SMALL_MRES_MCAD_Composition-Mosaic"
+  },
+  "params": {
+    "descriptor": "eui-hrieuv174-image",
+    "stride": 2
+  },
+  "reason": "drawn from 435 continuous HRI_EUV sequences in the archive",
+  "date": "2026-12-01",
+  "seed": 20261201
+}
