@@ -1,8 +1,8 @@
 {
- "id": "2026-12-01",
- "date": "2026-12-01",
- "title": "Composition Mosaic campaign, seen from 0.40 au",
- "caption": "High-cadence observation on 28 March 2023, with Solar Orbiter 0.40 au from the Sun. Observing plan: L_SMALL_MRES_MCAD_Composition-Mosaic. HRI EUV 174 Å, 1001″ field of view (292 Mm), one frame every 10 s. 45 minutes of the Sun in 14 seconds.",
+ "id": "2026-12-02",
+ "date": "2026-12-02",
+ "title": "AR Long Term campaign, seen from 0.35 au",
+ "caption": "High-cadence observation on 2 April 2022, with Solar Orbiter 0.35 au from the Sun. Observing plan: R_SMALL_MRES_MCAD_AR-Long-Term. HRI EUV 174 Å, 1001″ field of view (258 Mm), one frame every 10 s. 45 minutes of the Sun in 14 seconds.",
  "source": "eui_hri",
  "source_name": "Solar Orbiter EUI/HRI",
  "instrument": "Solar Orbiter EUI/HRI_EUV",
@@ -10,20 +10,20 @@
  "event": {
   "type": "OBS",
   "catalog": "Solar Orbiter Archive (SOAR)",
-  "id": "eui_hri:2023-03-28T20:30:04",
-  "start": "2023-03-28T20:30:04",
-  "end": "2023-03-28T21:29:59",
-  "peak": "2023-03-28T21:06:25",
-  "frames_in_archive": 720,
-  "native_cadence_s": 5.0,
-  "soop": "L_SMALL_MRES_MCAD_Composition-Mosaic"
+  "id": "eui_hri:2022-04-02T09:19:15",
+  "start": "2022-04-02T09:19:15",
+  "end": "2022-04-02T10:34:05",
+  "peak": "2022-04-02T09:42:00",
+  "frames_in_archive": 450,
+  "native_cadence_s": 10.0,
+  "soop": "R_SMALL_MRES_MCAD_AR-Long-Term"
  },
  "reason": "drawn from 435 continuous HRI_EUV sequences in the archive",
  "obs": {
   "observer": "Solar Orbiter",
-  "dsun_au": 0.402,
-  "t_start": "2023-03-28T20:44:00",
-  "t_end": "2023-03-28T21:28:50",
+  "dsun_au": 0.355,
+  "t_start": "2022-04-02T09:19:36",
+  "t_end": "2022-04-02T10:04:26",
   "frames": 270,
   "cadence_s": 10.0,
   "span_min": 44.8,
@@ -32,31 +32,31 @@
    1002.7
   ],
   "fov_mm": [
-   291.8,
-   292.4
+   257.6,
+   258.1
   ],
-  "km_per_px": 286.9,
+  "km_per_px": 253.3,
   "center_hpc": [
-   -91.3,
-   539.2
+   -2094.5,
+   799.5
   ],
-  "roll_deg": -1.53
+  "roll_deg": 3.19
  },
  "clip": {
-  "file": "clips/2026-12-01.mp4",
-  "poster": "posters/2026-12-01.jpg",
+  "file": "clips/2026-12-02.mp4",
+  "poster": "posters/2026-12-02.jpg",
   "width": 1078,
   "height": 1080,
   "fps": 19,
   "duration_s": 14.21,
-  "size_bytes": 10753443,
+  "size_bytes": 4767458,
   "speedup": 189,
   "scaling": {
    "stretch": "asinh",
    "asinh_a": 0.05,
    "flare_capped": false,
-   "vmin": 157.0377,
-   "vmax": 2715.4786,
+   "vmin": 294.8369,
+   "vmax": 15443.1032,
    "percentiles": [
     1.0,
     99.9
@@ -68,41 +68,41 @@
   "soar": "https://soar.esac.esa.int/soar/"
  },
  "recipe": {
-  "ticket": "tickets/2026-12-01.json",
-  "command": "sundaily fetch 2026-12-01"
+  "ticket": "tickets/2026-12-02.json",
+  "command": "sundaily fetch 2026-12-02"
  },
  "qc": {
   "frames": 270,
   "gaps": 0,
-  "longest_gap_s": 10.0,
-  "brightness_jump_median": 0.0002,
-  "brightness_jump_max": 0.001,
+  "longest_gap_s": 10.5,
+  "brightness_jump_median": 0.0005,
+  "brightness_jump_max": 0.003,
   "nan_fraction_max": 0.0
  },
  "notes": {
   "stabilisation": {
    "frames": 270,
-   "rms_step_px": 0.854,
+   "rms_step_px": 1.114,
    "total_drift_px": [
-    -9.5,
-    3.4
+    -9.1,
+    1.7
    ],
-   "residual_rms_step_px": 0.204,
+   "residual_rms_step_px": 0.032,
    "rejected_steps": 0
   }
  },
  "pipeline": {
   "version": "0.1.0",
   "sha": "c6c55ff",
-  "run_url": "https://github.com/songsolarphysics/sun-daily/actions/runs/46689501837",
-  "generated": "2026-12-01T16:27:07"
+  "run_url": "https://github.com/songsolarphysics/sun-daily/actions/runs/46977820270",
+  "generated": "2026-12-02T21:53:35"
  },
  "download": {
   "files": 270,
-  "bytes": 1554575040
+  "bytes": 1422515520
  },
  "timing_s": {
-  "fetch": 390,
-  "process": 101
+  "fetch": 332,
+  "process": 92
  }
 }

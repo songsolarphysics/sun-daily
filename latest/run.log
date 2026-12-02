@@ -1,7 +1,7 @@
-16:18:57 INFO    sun-daily 0.1.0  date 2026-12-01  seed 20261201  order ['eui_hri', 'aia_synoptic', 'aia_closeup']
-16:18:57 INFO    ticket: EUI/HRI 174 Å sequence, 10 s cadence | 2023-03-28T20:43:55 -> 2023-03-28T21:28:55 | {'descriptor': 'eui-hrieuv174-image', 'stride': 2}
-16:18:58 INFO    SOAR: 270 files, 1555 MB listed
-16:25:26 INFO    downloaded 270/270 files, 1555 MB in 388s
-16:26:45 INFO    de-jitter: {'frames': 270, 'rms_step_px': 0.854, 'total_drift_px': [-9.5, 3.4], 'residual_rms_step_px': 0.204, 'rejected_steps': 0}
-16:27:07 INFO    rendered 1078x1080, 270 frames at 19 fps = 14.2s, 10.8 MB
-16:27:07 INFO    done: High-cadence observation on 28 March 2023, with Solar Orbiter 0.40 au from the Sun. Observing plan: L_SMALL_MRES_MCAD_Composition-Mosaic. HRI EUV 174 Å, 1001″ field of view (292 Mm), one frame every 10 s. 45 minutes of the Sun in 14 seconds.
+21:46:31 INFO    sun-daily 0.1.0  date 2026-12-02  seed 20261202  order ['eui_hri', 'aia_closeup', 'aia_synoptic']
+21:46:31 INFO    ticket: EUI/HRI 174 Å sequence, 10 s cadence | 2022-04-02T09:19:30 -> 2022-04-02T10:04:30 | {'descriptor': 'eui-hrieuv174-image', 'stride': 1}
+21:46:33 INFO    SOAR: 270 files, 1423 MB listed
+21:52:03 INFO    downloaded 270/270 files, 1423 MB in 330s
+21:53:20 INFO    de-jitter: {'frames': 270, 'rms_step_px': 1.114, 'total_drift_px': [-9.1, 1.7], 'residual_rms_step_px': 0.032, 'rejected_steps': 0}
+21:53:35 INFO    rendered 1078x1080, 270 frames at 19 fps = 14.2s, 4.8 MB
+21:53:35 INFO    done: High-cadence observation on 2 April 2022, with Solar Orbiter 0.35 au from the Sun. Observing plan: R_SMALL_MRES_MCAD_AR-Long-Term. HRI EUV 174 Å, 1001″ field of view (258 Mm), one frame every 10 s. 45 minutes of the Sun in 14 seconds.

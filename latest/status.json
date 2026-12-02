@@ -1,16 +1,16 @@
 {
  "ok": true,
- "date": "2026-12-01",
- "seed": 20261201,
- "started": "2026-12-01T16:18:57",
+ "date": "2026-12-02",
+ "seed": 20261202,
+ "started": "2026-12-02T21:46:31",
  "source": "eui_hri",
- "title": "Composition Mosaic campaign, seen from 0.40 au",
- "finished": "2026-12-01T16:27:07",
+ "title": "AR Long Term campaign, seen from 0.35 au",
+ "finished": "2026-12-02T21:53:35",
  "attempts": [
   {
    "source": "eui_hri",
    "result": "ok",
-   "title": "Composition Mosaic campaign, seen from 0.40 au"
+   "title": "AR Long Term campaign, seen from 0.35 au"
   }
  ]
 }
