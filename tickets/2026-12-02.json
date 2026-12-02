@@ -1,0 +1,24 @@
+{
+  "source": "eui_hri",
+  "title": "AR Long Term campaign, seen from 0.35 au",
+  "t_start": "2022-04-02T09:19:30",
+  "t_end": "2022-04-02T10:04:30",
+  "event": {
+    "type": "OBS",
+    "catalog": "Solar Orbiter Archive (SOAR)",
+    "id": "eui_hri:2022-04-02T09:19:15",
+    "start": "2022-04-02T09:19:15",
+    "end": "2022-04-02T10:34:05",
+    "peak": "2022-04-02T09:42:00",
+    "frames_in_archive": 450,
+    "native_cadence_s": 10.0,
+    "soop": "R_SMALL_MRES_MCAD_AR-Long-Term"
+  },
+  "params": {
+    "descriptor": "eui-hrieuv174-image",
+    "stride": 1
+  },
+  "reason": "drawn from 435 continuous HRI_EUV sequences in the archive",
+  "date": "2026-12-02",
+  "seed": 20261202
+}
