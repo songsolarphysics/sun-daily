@@ -1,0 +1,6 @@
+01:16:01 INFO    sun-daily 0.1.0  date 2026-12-04  seed 20261204  order ['aia_closeup', 'eui_hri', 'aia_synoptic']
+01:16:03 INFO    HEK draw 1: 2012-01-17 +60d  14 CJ events
+01:16:03 INFO    ticket: Coronal jet | 2012-03-07T20:32:12 -> 2012-03-07T21:22:12 | {'wavelength': 171, 'cadence_s': 12, 'fov_arcsec': 300.0, 'center_hpc': [-312.0, 1016.0], 't_ref': '2012-03-07T21:10:12', 'tracking': False}
+01:16:08 INFO    JSOC: 251 records for aia.lev1_euv_12s 171 Å, exporting 300" cut-outs
+01:23:17 INFO    rendered 1080x1080, 246 frames at 18 fps = 13.7s, 10.8 MB
+01:23:17 INFO    done: Coronal jet, reported from 20:40 to 21:40 UT on 7 March 2012. AIA 171 Å, 300″ field of view (216 Mm), one frame every 12 s. 50 minutes of the Sun in 14 seconds.

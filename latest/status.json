@@ -1,16 +1,16 @@
 {
  "ok": true,
- "date": "2026-12-02",
- "seed": 20261202,
- "started": "2026-12-02T21:46:31",
- "source": "eui_hri",
- "title": "AR Long Term campaign, seen from 0.35 au",
- "finished": "2026-12-02T21:53:35",
+ "date": "2026-12-04",
+ "seed": 20261204,
+ "started": "2026-12-04T01:16:01",
+ "source": "aia_closeup",
+ "title": "Coronal jet",
+ "finished": "2026-12-04T01:23:17",
  "attempts": [
   {
-   "source": "eui_hri",
+   "source": "aia_closeup",
    "result": "ok",
-   "title": "AR Long Term campaign, seen from 0.35 au"
+   "title": "Coronal jet"
   }
  ]
 }

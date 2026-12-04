@@ -1,7 +1,6 @@
-21:46:31 INFO    sun-daily 0.1.0  date 2026-12-02  seed 20261202  order ['eui_hri', 'aia_closeup', 'aia_synoptic']
-21:46:31 INFO    ticket: EUI/HRI 174 Å sequence, 10 s cadence | 2022-04-02T09:19:30 -> 2022-04-02T10:04:30 | {'descriptor': 'eui-hrieuv174-image', 'stride': 1}
-21:46:33 INFO    SOAR: 270 files, 1423 MB listed
-21:52:03 INFO    downloaded 270/270 files, 1423 MB in 330s
-21:53:20 INFO    de-jitter: {'frames': 270, 'rms_step_px': 1.114, 'total_drift_px': [-9.1, 1.7], 'residual_rms_step_px': 0.032, 'rejected_steps': 0}
-21:53:35 INFO    rendered 1078x1080, 270 frames at 19 fps = 14.2s, 4.8 MB
-21:53:35 INFO    done: High-cadence observation on 2 April 2022, with Solar Orbiter 0.35 au from the Sun. Observing plan: R_SMALL_MRES_MCAD_AR-Long-Term. HRI EUV 174 Å, 1001″ field of view (258 Mm), one frame every 10 s. 45 minutes of the Sun in 14 seconds.
+01:16:01 INFO    sun-daily 0.1.0  date 2026-12-04  seed 20261204  order ['aia_closeup', 'eui_hri', 'aia_synoptic']
+01:16:03 INFO    HEK draw 1: 2012-01-17 +60d  14 CJ events
+01:16:03 INFO    ticket: Coronal jet | 2012-03-07T20:32:12 -> 2012-03-07T21:22:12 | {'wavelength': 171, 'cadence_s': 12, 'fov_arcsec': 300.0, 'center_hpc': [-312.0, 1016.0], 't_ref': '2012-03-07T21:10:12', 'tracking': False}
+01:16:08 INFO    JSOC: 251 records for aia.lev1_euv_12s 171 Å, exporting 300" cut-outs
+01:23:17 INFO    rendered 1080x1080, 246 frames at 18 fps = 13.7s, 10.8 MB
+01:23:17 INFO    done: Coronal jet, reported from 20:40 to 21:40 UT on 7 March 2012. AIA 171 Å, 300″ field of view (216 Mm), one frame every 12 s. 50 minutes of the Sun in 14 seconds.
