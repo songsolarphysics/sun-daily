@@ -1,0 +1,35 @@
+{
+  "source": "aia_closeup",
+  "title": "Filament eruption",
+  "t_start": "2015-08-23T03:25:06",
+  "t_end": "2015-08-23T05:25:06",
+  "event": {
+    "type": "FE",
+    "catalog": "HEK / schryver",
+    "id": "SOL2015-08-23T03:40:06L152C090",
+    "start": "2015-08-23T03:40:06",
+    "peak": "2015-08-23T04:40:06",
+    "end": "2015-08-23T05:40:06",
+    "goes_class": null,
+    "ar": null,
+    "hpc_x": -706.0,
+    "hpc_y": -87.0,
+    "hgs_lon": -47.928997,
+    "hgs_lat": -0.59428299,
+    "description": "A filament erupts from a small bipolar regions surrounded by very quiet sun and adjacent to a CH channel. The erupting event appears to remain 'collimated' over a large range as the event propagates towards the SE as seen against the disk."
+  },
+  "params": {
+    "wavelength": 304,
+    "cadence_s": 24,
+    "fov_arcsec": 660.0,
+    "center_hpc": [
+      -706.0,
+      -87.0
+    ],
+    "t_ref": "2015-08-23T04:40:06",
+    "tracking": true
+  },
+  "reason": "drawn from HEK filament eruptions in a random window of the SDO era",
+  "date": "2026-12-06",
+  "seed": 20261206
+}

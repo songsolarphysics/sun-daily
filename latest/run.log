@@ -1,14 +1,6 @@
-08:06:36 INFO    sun-daily 0.1.0  date 2026-12-05  seed 20261205  order ['eui_hri', 'aia_closeup', 'aia_synoptic']
-08:06:36 INFO    ticket: EUI/HRI 174 Å sequence, 10 s cadence | 2025-04-24T22:00:00 -> 2025-04-24T22:29:50 | {'descriptor': 'eui-hrieuvopn-image', 'stride': 1}
-08:06:37 WARNING GET https://soar.esac.esa.int/soar-sl-tap/tap/sync failed (ConnectionError); retry 1/3 in 4s
-08:06:42 WARNING GET https://soar.esac.esa.int/soar-sl-tap/tap/sync failed (ConnectionError); retry 2/3 in 8s
-08:06:50 WARNING GET https://soar.esac.esa.int/soar-sl-tap/tap/sync failed (ConnectionError); retry 3/3 in 12s
-08:07:03 WARNING ticket failed: GET https://soar.esac.esa.int/soar-sl-tap/tap/sync failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
-08:07:03 INFO    ticket: EUI/HRI 174 Å sequence, 10 s cadence | 2024-04-08T17:07:03 -> 2024-04-08T17:52:03 | {'descriptor': 'eui-hrieuv174-image', 'stride': 1}
-08:07:04 WARNING GET https://soar.esac.esa.int/soar-sl-tap/tap/sync failed (ConnectionError); retry 1/3 in 4s
-08:07:09 WARNING GET https://soar.esac.esa.int/soar-sl-tap/tap/sync failed (ConnectionError); retry 2/3 in 8s
-08:07:17 WARNING GET https://soar.esac.esa.int/soar-sl-tap/tap/sync failed (ConnectionError); retry 3/3 in 12s
-08:07:30 WARNING ticket failed: GET https://soar.esac.esa.int/soar-sl-tap/tap/sync failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
-08:07:37 INFO    HEK draw 1: 2021-02-06 +60d  23 CJ events
-08:07:37 INFO    ticket: Coronal jet | 2021-03-30T15:48:23 -> 2021-03-30T16:38:23 | {'wavelength': 193, 'cadence_s': 12, 'fov_arcsec': 300.0, 'center_hpc': [-83.7, 990.5], 't_ref': '2021-03-30T16:29:23', 'tracking': False}
-08:07:41 INFO    JSOC: 251 records for aia.lev1_euv_12s 193 Å, exporting 300" cut-outs
+07:52:53 INFO    sun-daily 0.1.0  date 2026-12-06  seed 20261206  order ['aia_closeup', 'eui_hri', 'aia_synoptic']
+07:52:55 INFO    HEK draw 1: 2015-08-07 +60d  5 FE events
+07:52:55 INFO    ticket: Filament eruption | 2015-08-23T03:25:06 -> 2015-08-23T05:25:06 | {'wavelength': 304, 'cadence_s': 24, 'fov_arcsec': 660.0, 'center_hpc': [-706.0, -87.0], 't_ref': '2015-08-23T04:40:06', 'tracking': True}
+07:53:02 INFO    JSOC: 301 records for aia.lev1_euv_12s 304 Å, exporting 660" cut-outs
+08:03:06 INFO    rendered 1080x1080, 301 frames at 22 fps = 13.7s, 10.7 MB
+08:03:06 INFO    done: Filament eruption, reported from 03:40 to 05:40 UT on 23 August 2015. AIA 304 Å, 660″ field of view (484 Mm), one frame every 24 s. 120 minutes of the Sun in 14 seconds.
