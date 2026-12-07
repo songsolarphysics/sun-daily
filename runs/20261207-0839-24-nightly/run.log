@@ -1,0 +1,7 @@
+08:39:07 INFO    sun-daily 0.1.0  date 2026-12-07  seed 20261207  order ['aia_synoptic', 'aia_closeup', 'eui_hri']
+08:39:08 INFO    HEK draw 1: 2012-10-08 +60d  4 flares >= M5.0
+08:39:08 INFO    ticket: M6.0 flare in AR 11613, full disk | 2012-11-13T01:24:00 -> 2012-11-13T04:24:00 | {'wavelength': 193, 'cadence_s': 120, 'center_hpc': [0.0, 0.0]}
+08:39:16 INFO    downloaded 91/91 files, 112 MB in 8s
+08:39:19 INFO    exposure control: 16 short exposures, 0 long frames composited, 91 frames kept
+08:39:27 INFO    rendered 1080x1080, 91 frames at 8 fps = 11.4s, 1.7 MB
+08:39:27 INFO    done: M6.0 flare in active region 11613, peaking at 02:04 UT on 13 November 2012. AIA 193 Å, 2458″ field of view (1764 Mm), one frame every 120 s. 180 minutes of the Sun in 11 seconds.
