@@ -1,0 +1,28 @@
+{
+ "ok": true,
+ "date": "2026-12-09",
+ "seed": 20261209,
+ "started": "2026-12-09T11:44:30",
+ "source": "aia_synoptic",
+ "title": "M5.7 flare in AR 13311, full disk",
+ "finished": "2026-12-09T11:45:38",
+ "attempts": [
+  {
+   "source": "eui_hri",
+   "result": "failed",
+   "title": "EUI/HRI 174 \u00c5 sequence, 10 s cadence",
+   "why": "GET https://soar.esac.esa.int/soar-sl-tap/tap/sync failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  {
+   "source": "eui_hri",
+   "result": "failed",
+   "title": "EUI/HRI 174 \u00c5 sequence, 16 s cadence",
+   "why": "GET https://soar.esac.esa.int/soar-sl-tap/tap/sync failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  {
+   "source": "aia_synoptic",
+   "result": "ok",
+   "title": "M5.7 flare in AR 13311, full disk"
+  }
+ ]
+}
