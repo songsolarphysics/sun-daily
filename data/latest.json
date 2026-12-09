@@ -1,8 +1,8 @@
 {
- "id": "2026-12-07",
- "date": "2026-12-07",
- "title": "M6.0 flare in AR 11613, full disk",
- "caption": "M6.0 flare in active region 11613, peaking at 02:04 UT on 13 November 2012. AIA 193 Å, 2458″ field of view (1764 Mm), one frame every 120 s. 180 minutes of the Sun in 11 seconds.",
+ "id": "2026-12-09",
+ "date": "2026-12-09",
+ "title": "M5.7 flare in AR 13311, full disk",
+ "caption": "M5.7 flare in active region 13311, peaking at 15:00 UT on 20 May 2023. AIA 193 Å, 2458″ field of view (1804 Mm), one frame every 120 s. 180 minutes of the Sun in 11 seconds.",
  "source": "aia_synoptic",
  "source_name": "SDO/AIA full disk",
  "instrument": "SDO/AIA",
@@ -10,24 +10,24 @@
  "event": {
   "type": "FL",
   "catalog": "HEK / SSW Latest Events",
-  "id": "SOL2012-11-13T01:58:00L206C115",
-  "start": "2012-11-13T01:58:00",
-  "peak": "2012-11-13T02:04:00",
-  "end": "2012-11-13T02:06:00",
-  "goes_class": "M6.0",
-  "ar": 11613,
-  "hpc_x": -633.6,
-  "hpc_y": -442.6,
-  "hgs_lon": -46.0,
-  "hgs_lat": -25.0,
+  "id": "SOL2023-05-20T14:54:00L269C073",
+  "start": "2023-05-20T14:54:00",
+  "peak": "2023-05-20T15:00:00",
+  "end": "2023-05-20T15:04:00",
+  "goes_class": "M5.7",
+  "ar": 13311,
+  "hpc_x": -744.2,
+  "hpc_y": 296.5,
+  "hgs_lon": -55.0,
+  "hgs_lat": 17.0,
   "description": null
  },
  "reason": "drawn from HEK flares >= M5.0 in a random 60-day window",
  "obs": {
   "observer": "SDO",
-  "dsun_au": 0.99,
-  "t_start": "2012-11-13T01:24:09",
-  "t_end": "2012-11-13T04:24:07",
+  "dsun_au": 1.012,
+  "t_start": "2023-05-20T14:20:05",
+  "t_end": "2023-05-20T17:20:05",
   "frames": 91,
   "cadence_s": 120.0,
   "span_min": 180.0,
@@ -36,10 +36,10 @@
    2457.6
   ],
   "fov_mm": [
-   1764.0,
-   1764.0
+   1803.5,
+   1803.5
   ],
-  "km_per_px": 1722.7,
+  "km_per_px": 1761.3,
   "center_hpc": [
    0.0,
    0.0
@@ -47,20 +47,20 @@
   "roll_deg": 0.0
  },
  "clip": {
-  "file": "clips/2026-12-07.mp4",
-  "poster": "posters/2026-12-07.jpg",
+  "file": "clips/2026-12-09.mp4",
+  "poster": "posters/2026-12-09.jpg",
   "width": 1080,
   "height": 1080,
   "fps": 8,
   "duration_s": 11.38,
-  "size_bytes": 1731043,
+  "size_bytes": 1519292,
   "speedup": 949,
   "scaling": {
    "stretch": "asinh",
    "asinh_a": 0.02,
    "flare_capped": false,
-   "vmin": -0.1991,
-   "vmax": 3086.3257,
+   "vmin": -0.1687,
+   "vmax": 2341.0519,
    "percentiles": [
     0.5,
     99.95
@@ -70,40 +70,40 @@
   "archived": false
  },
  "links": {
-  "ads": "https://ui.adsabs.harvard.edu/search/q=full%3A%28%222012%20November%2013%22%20OR%20%2213%20November%202012%22%20OR%20%22SOL2012-11-13%22%29%20abs%3A%28flare%20OR%20eruption%20OR%20filament%20OR%20jet%29&sort=citation_count%20desc",
-  "solarmonitor": "https://solarmonitor.org/?date=20121113"
+  "ads": "https://ui.adsabs.harvard.edu/search/q=full%3A%28%222023%20May%2020%22%20OR%20%2220%20May%202023%22%20OR%20%22SOL2023-05-20%22%29%20abs%3A%28flare%20OR%20eruption%20OR%20filament%20OR%20jet%29&sort=citation_count%20desc",
+  "solarmonitor": "https://solarmonitor.org/?date=20230520"
  },
  "recipe": {
-  "ticket": "tickets/2026-12-07.json",
-  "command": "sundaily fetch 2026-12-07"
+  "ticket": "tickets/2026-12-09.json",
+  "command": "sundaily fetch 2026-12-09"
  },
  "qc": {
   "frames": 91,
   "gaps": 0,
   "longest_gap_s": 121.4,
-  "brightness_jump_median": 0.0004,
-  "brightness_jump_max": 0.016,
+  "brightness_jump_median": 0.0008,
+  "brightness_jump_max": 0.018,
   "nan_fraction_max": 0.0
  },
  "notes": {
   "exposures": {
    "frames_read": 91,
-   "short_exposures": 16,
+   "short_exposures": 29,
    "long_frames_composited": 0
   }
  },
  "pipeline": {
   "version": "0.1.0",
   "sha": "c6c55ff",
-  "run_url": "https://github.com/songsolarphysics/sun-daily/actions/runs/47782205212",
-  "generated": "2026-12-07T08:39:27"
+  "run_url": "https://github.com/songsolarphysics/sun-daily/actions/runs/48294336675",
+  "generated": "2026-12-09T11:45:38"
  },
  "download": {
   "files": 91,
-  "bytes": 112147200
+  "bytes": 106568640
  },
  "timing_s": {
-  "fetch": 8,
-  "process": 11
+  "fetch": 6,
+  "process": 6
  }
 }

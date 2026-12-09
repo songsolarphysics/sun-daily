@@ -1,0 +1,32 @@
+{
+  "source": "aia_synoptic",
+  "title": "M5.7 flare in AR 13311, full disk",
+  "t_start": "2023-05-20T14:20:00",
+  "t_end": "2023-05-20T17:20:00",
+  "event": {
+    "type": "FL",
+    "catalog": "HEK / SSW Latest Events",
+    "id": "SOL2023-05-20T14:54:00L269C073",
+    "start": "2023-05-20T14:54:00",
+    "peak": "2023-05-20T15:00:00",
+    "end": "2023-05-20T15:04:00",
+    "goes_class": "M5.7",
+    "ar": 13311,
+    "hpc_x": -744.2,
+    "hpc_y": 296.5,
+    "hgs_lon": -55.0,
+    "hgs_lat": 17.0,
+    "description": null
+  },
+  "params": {
+    "wavelength": 193,
+    "cadence_s": 120,
+    "center_hpc": [
+      0.0,
+      0.0
+    ]
+  },
+  "reason": "drawn from HEK flares >= M5.0 in a random 60-day window",
+  "date": "2026-12-09",
+  "seed": 20261209
+}
