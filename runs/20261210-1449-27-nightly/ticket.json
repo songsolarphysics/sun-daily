@@ -1,0 +1,35 @@
+{
+  "source": "aia_closeup",
+  "title": "Filament eruption",
+  "t_start": "2017-03-24T16:15:01",
+  "t_end": "2017-03-24T18:15:01",
+  "event": {
+    "type": "FE",
+    "catalog": "HEK / halocme",
+    "id": "SOL2017-03-24T16:30:01L025C102",
+    "start": "2017-03-24T16:30:01",
+    "peak": "2017-03-24T17:30:01",
+    "end": "2017-03-24T18:30:01",
+    "goes_class": null,
+    "ar": null,
+    "hpc_x": -1060.0,
+    "hpc_y": -230.0,
+    "hgs_lon": -88.781314,
+    "hgs_lat": -12.185227,
+    "description": "The source region was slightly behind the limb.  In difference images in 211 A and 193 A, the front is seen ahead of the prominence.  Indeed this eruption was associated with a CME (http://spaceweather.gmu.edu/seeds/mkmovie.php?cme=20170324.174809.w030.v0340.p098&frame=14&r)."
+  },
+  "params": {
+    "wavelength": 171,
+    "cadence_s": 24,
+    "fov_arcsec": 660.0,
+    "center_hpc": [
+      -1060.0,
+      -230.0
+    ],
+    "t_ref": "2017-03-24T17:30:01",
+    "tracking": false
+  },
+  "reason": "drawn from HEK filament eruptions in a random window of the SDO era",
+  "date": "2026-12-10",
+  "seed": 20261210
+}

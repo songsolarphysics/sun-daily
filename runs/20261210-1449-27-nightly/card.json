@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-10",
+ "date": "2026-12-10",
+ "title": "Filament eruption",
+ "caption": "Filament eruption, reported from 16:30 to 18:30 UT on 24 March 2017. AIA 171 Å, 660″ field of view (477 Mm), one frame every 24 s. 120 minutes of the Sun in 14 seconds.",
+ "source": "aia_closeup",
+ "source_name": "SDO/AIA close-up",
+ "instrument": "SDO/AIA",
+ "label": "AIA 171 Å",
+ "event": {
+  "type": "FE",
+  "catalog": "HEK / halocme",
+  "id": "SOL2017-03-24T16:30:01L025C102",
+  "start": "2017-03-24T16:30:01",
+  "peak": "2017-03-24T17:30:01",
+  "end": "2017-03-24T18:30:01",
+  "goes_class": null,
+  "ar": null,
+  "hpc_x": -1060.0,
+  "hpc_y": -230.0,
+  "hgs_lon": -88.781314,
+  "hgs_lat": -12.185227,
+  "description": "The source region was slightly behind the limb.  In difference images in 211 A and 193 A, the front is seen ahead of the prominence.  Indeed this eruption was associated with a CME (http://spaceweather.gmu.edu/seeds/mkmovie.php?cme=20170324.174809.w030.v0340.p098&frame=14&r)."
+ },
+ "reason": "drawn from HEK filament eruptions in a random window of the SDO era",
+ "obs": {
+  "observer": "SDO",
+  "dsun_au": 0.997,
+  "t_start": "2017-03-24T16:15:10",
+  "t_end": "2017-03-24T18:15:10",
+  "frames": 301,
+  "cadence_s": 24.0,
+  "span_min": 120.0,
+  "fov_arcsec": [
+   660.0,
+   660.0
+  ],
+  "fov_mm": [
+   477.2,
+   477.2
+  ],
+  "km_per_px": 433.5,
+  "center_hpc": [
+   -1060.0,
+   -230.0
+  ],
+  "roll_deg": 0.0
+ },
+ "clip": {
+  "file": "clips/2026-12-10.mp4",
+  "poster": "posters/2026-12-10.jpg",
+  "width": 1080,
+  "height": 1080,
+  "fps": 22,
+  "duration_s": 13.68,
+  "size_bytes": 8163752,
+  "speedup": 526,
+  "scaling": {
+   "stretch": "asinh",
+   "asinh_a": 0.08,
+   "flare_capped": false,
+   "vmin": 2.4998,
+   "vmax": 580.9554,
+   "percentiles": [
+    1.0,
+    99.95
+   ],
+   "cmap": "sdoaia171"
+  }
+ },
+ "links": {
+  "ads": "https://ui.adsabs.harvard.edu/search/q=full%3A%28%222017%20March%2024%22%20OR%20%2224%20March%202017%22%20OR%20%22SOL2017-03-24%22%29%20abs%3A%28flare%20OR%20eruption%20OR%20filament%20OR%20jet%29&sort=citation_count%20desc",
+  "solarmonitor": "https://solarmonitor.org/?date=20170324"
+ },
+ "recipe": {
+  "ticket": "tickets/2026-12-10.json",
+  "command": "sundaily fetch 2026-12-10"
+ },
+ "qc": {
+  "frames": 301,
+  "gaps": 0,
+  "longest_gap_s": 24.0,
+  "brightness_jump_median": 0.0002,
+  "brightness_jump_max": 0.001,
+  "nan_fraction_max": 0.2428
+ },
+ "notes": {},
+ "pipeline": {
+  "version": "0.1.0",
+  "sha": "c6c55ff",
+  "run_url": "https://github.com/songsolarphysics/sun-daily/actions/runs/48570168974",
+  "generated": "2026-12-10T14:48:57"
+ },
+ "download": {
+  "files": 301,
+  "bytes": 216691200
+ },
+ "timing_s": {
+  "fetch": 576,
+  "process": 29
+ }
+}

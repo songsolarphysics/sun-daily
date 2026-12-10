@@ -1,0 +1,6 @@
+14:38:48 INFO    sun-daily 0.1.0  date 2026-12-10  seed 20261210  order ['aia_closeup', 'eui_hri', 'aia_synoptic']
+14:38:52 INFO    HEK draw 1: 2017-03-16 +60d  6 FE events
+14:38:52 INFO    ticket: Filament eruption | 2017-03-24T16:15:01 -> 2017-03-24T18:15:01 | {'wavelength': 171, 'cadence_s': 24, 'fov_arcsec': 660.0, 'center_hpc': [-1060.0, -230.0], 't_ref': '2017-03-24T17:30:01', 'tracking': False}
+14:38:56 INFO    JSOC: 301 records for aia.lev1_euv_12s 171 Å, exporting 660" cut-outs
+14:48:57 INFO    rendered 1080x1080, 301 frames at 22 fps = 13.7s, 8.2 MB
+14:48:57 INFO    done: Filament eruption, reported from 16:30 to 18:30 UT on 24 March 2017. AIA 171 Å, 660″ field of view (477 Mm), one frame every 24 s. 120 minutes of the Sun in 14 seconds.
