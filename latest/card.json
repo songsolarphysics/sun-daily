@@ -1,66 +1,66 @@
 {
- "id": "2026-12-10",
- "date": "2026-12-10",
- "title": "Filament eruption",
- "caption": "Filament eruption, reported from 16:30 to 18:30 UT on 24 March 2017. AIA 171 Å, 660″ field of view (477 Mm), one frame every 24 s. 120 minutes of the Sun in 14 seconds.",
+ "id": "2026-12-11",
+ "date": "2026-12-11",
+ "title": "M1.6 flare",
+ "caption": "M1.6 flare, peaking at 22:08 UT on 22 December 2013. AIA 171 Å, 480″ field of view (343 Mm), one frame every 24 s. 75 minutes of the Sun in 14 seconds.",
  "source": "aia_closeup",
  "source_name": "SDO/AIA close-up",
  "instrument": "SDO/AIA",
  "label": "AIA 171 Å",
  "event": {
-  "type": "FE",
-  "catalog": "HEK / halocme",
-  "id": "SOL2017-03-24T16:30:01L025C102",
-  "start": "2017-03-24T16:30:01",
-  "peak": "2017-03-24T17:30:01",
-  "end": "2017-03-24T18:30:01",
-  "goes_class": null,
+  "type": "FL",
+  "catalog": "HEK / SSW Latest Events",
+  "id": "SOL2013-12-22T21:23:00L310C090",
+  "start": "2013-12-22T21:23:00",
+  "peak": "2013-12-22T22:08:00",
+  "end": "2013-12-22T22:13:00",
+  "goes_class": "M1.6",
   "ar": null,
-  "hpc_x": -1060.0,
-  "hpc_y": -230.0,
-  "hgs_lon": -88.781314,
-  "hgs_lat": -12.185227,
-  "description": "The source region was slightly behind the limb.  In difference images in 211 A and 193 A, the front is seen ahead of the prominence.  Indeed this eruption was associated with a CME (http://spaceweather.gmu.edu/seeds/mkmovie.php?cme=20170324.174809.w030.v0340.p098&frame=14&r)."
+  "hpc_x": 0.0,
+  "hpc_y": 32.5,
+  "hgs_lon": 0.0,
+  "hgs_lat": 0.0,
+  "description": null
  },
- "reason": "drawn from HEK filament eruptions in a random window of the SDO era",
+ "reason": "drawn from HEK flares >= M1.0 in a random window of the SDO era",
  "obs": {
   "observer": "SDO",
-  "dsun_au": 0.997,
-  "t_start": "2017-03-24T16:15:10",
-  "t_end": "2017-03-24T18:15:10",
-  "frames": 301,
+  "dsun_au": 0.983,
+  "t_start": "2013-12-22T21:43:12",
+  "t_end": "2013-12-22T22:58:00",
+  "frames": 188,
   "cadence_s": 24.0,
-  "span_min": 120.0,
+  "span_min": 74.8,
   "fov_arcsec": [
-   660.0,
-   660.0
+   480.2,
+   480.2
   ],
   "fov_mm": [
-   477.2,
-   477.2
+   342.5,
+   342.5
   ],
-  "km_per_px": 433.5,
+  "km_per_px": 427.6,
   "center_hpc": [
-   -1060.0,
-   -230.0
+   0.0,
+   32.5
   ],
   "roll_deg": 0.0
  },
  "clip": {
-  "file": "clips/2026-12-10.mp4",
-  "poster": "posters/2026-12-10.jpg",
+  "file": "clips/2026-12-11.mp4",
+  "poster": "posters/2026-12-11.jpg",
   "width": 1080,
   "height": 1080,
-  "fps": 22,
-  "duration_s": 13.68,
-  "size_bytes": 8163752,
-  "speedup": 526,
+  "fps": 13,
+  "duration_s": 14.46,
+  "size_bytes": 7853428,
+  "speedup": 310,
   "scaling": {
    "stretch": "asinh",
    "asinh_a": 0.08,
    "flare_capped": false,
-   "vmin": 2.4998,
-   "vmax": 580.9554,
+   "vmin": 34.997,
+   "vmax": 1835.1765,
    "percentiles": [
     1.0,
     99.95
@@ -69,34 +69,34 @@
   }
  },
  "links": {
-  "ads": "https://ui.adsabs.harvard.edu/search/q=full%3A%28%222017%20March%2024%22%20OR%20%2224%20March%202017%22%20OR%20%22SOL2017-03-24%22%29%20abs%3A%28flare%20OR%20eruption%20OR%20filament%20OR%20jet%29&sort=citation_count%20desc",
-  "solarmonitor": "https://solarmonitor.org/?date=20170324"
+  "ads": "https://ui.adsabs.harvard.edu/search/q=full%3A%28%222013%20December%2022%22%20OR%20%2222%20December%202013%22%20OR%20%22SOL2013-12-22%22%29%20abs%3A%28flare%20OR%20eruption%20OR%20filament%20OR%20jet%29&sort=citation_count%20desc",
+  "solarmonitor": "https://solarmonitor.org/?date=20131222"
  },
  "recipe": {
-  "ticket": "tickets/2026-12-10.json",
-  "command": "sundaily fetch 2026-12-10"
+  "ticket": "tickets/2026-12-11.json",
+  "command": "sundaily fetch 2026-12-11"
  },
  "qc": {
-  "frames": 301,
+  "frames": 188,
   "gaps": 0,
   "longest_gap_s": 24.0,
-  "brightness_jump_median": 0.0002,
+  "brightness_jump_median": 0.0003,
   "brightness_jump_max": 0.001,
-  "nan_fraction_max": 0.2428
+  "nan_fraction_max": 0.0
  },
  "notes": {},
  "pipeline": {
   "version": "0.1.0",
   "sha": "c6c55ff",
-  "run_url": "https://github.com/songsolarphysics/sun-daily/actions/runs/48570168974",
-  "generated": "2026-12-10T14:48:57"
+  "run_url": "https://github.com/songsolarphysics/sun-daily/actions/runs/48813619257",
+  "generated": "2026-12-11T15:32:10"
  },
  "download": {
-  "files": 301,
-  "bytes": 216691200
+  "files": 188,
+  "bytes": 100532160
  },
  "timing_s": {
-  "fetch": 576,
-  "process": 29
+  "fetch": 233,
+  "process": 20
  }
 }

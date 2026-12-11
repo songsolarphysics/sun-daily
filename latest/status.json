@@ -1,16 +1,28 @@
 {
  "ok": true,
- "date": "2026-12-10",
- "seed": 20261210,
- "started": "2026-12-10T14:38:48",
+ "date": "2026-12-11",
+ "seed": 20261211,
+ "started": "2026-12-11T15:27:52",
  "source": "aia_closeup",
- "title": "Filament eruption",
- "finished": "2026-12-10T14:48:57",
+ "title": "M1.6 flare",
+ "finished": "2026-12-11T15:32:10",
  "attempts": [
+  {
+   "source": "eui_hri",
+   "result": "failed",
+   "title": "EUI/HRI 174 \u00c5 sequence, 10 s cadence",
+   "why": "https://soar.esac.esa.int/soar-sl-tap/tap/sync returned invalid JSON: '<html class=\"ltr\" dir=\"ltr\" lang=\"en-GB\">\\n<head>\\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" />\\n<meta charset=\"UTF-8\" />\\n<title>ESDC Archives - downtime</title>\\n<meta content=\"initial-scale=1'"
+  },
+  {
+   "source": "eui_hri",
+   "result": "failed",
+   "title": "EUI/HRI 174 \u00c5 sequence, 10 s cadence",
+   "why": "https://soar.esac.esa.int/soar-sl-tap/tap/sync returned invalid JSON: '<html class=\"ltr\" dir=\"ltr\" lang=\"en-GB\">\\n<head>\\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" />\\n<meta charset=\"UTF-8\" />\\n<title>ESDC Archives - downtime</title>\\n<meta content=\"initial-scale=1'"
+  },
   {
    "source": "aia_closeup",
    "result": "ok",
-   "title": "Filament eruption"
+   "title": "M1.6 flare"
   }
  ]
 }
