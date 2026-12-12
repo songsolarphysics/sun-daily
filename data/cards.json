@@ -1,5 +1,108 @@
 [
  {
+  "id": "2026-12-12",
+  "date": "2026-12-12",
+  "title": "M1.6 flare in AR 13078",
+  "caption": "M1.6 flare in active region 13078, peaking at 04:44 UT on 19 August 2022. AIA 131 Å, 481″ field of view (353 Mm), one frame every 24 s. 75 minutes of the Sun in 14 seconds.",
+  "source": "aia_closeup",
+  "source_name": "SDO/AIA close-up",
+  "instrument": "SDO/AIA",
+  "label": "AIA 131 Å",
+  "event": {
+   "type": "FL",
+   "catalog": "HEK / SSW Latest Events",
+   "id": "SOL2022-08-19T04:10:00L031C117",
+   "start": "2022-08-19T04:10:00",
+   "peak": "2022-08-19T04:44:00",
+   "end": "2022-08-19T05:01:01",
+   "goes_class": "M1.6",
+   "ar": 13078,
+   "hpc_x": 628.9,
+   "hpc_y": -495.4,
+   "hgs_lon": 48.0,
+   "hgs_lat": -27.0,
+   "description": null
+  },
+  "reason": "drawn from HEK flares >= M1.0 in a random window of the SDO era",
+  "obs": {
+   "observer": "SDO",
+   "dsun_au": 1.012,
+   "t_start": "2022-08-19T04:19:08",
+   "t_end": "2022-08-19T05:33:56",
+   "frames": 188,
+   "cadence_s": 24.0,
+   "span_min": 74.8,
+   "fov_arcsec": [
+    480.6,
+    480.6
+   ],
+   "fov_mm": [
+    352.8,
+    352.8
+   ],
+   "km_per_px": 441.0,
+   "center_hpc": [
+    628.9,
+    -495.4
+   ],
+   "roll_deg": 0.0
+  },
+  "clip": {
+   "file": "clips/2026-12-12.mp4",
+   "poster": "posters/2026-12-12.jpg",
+   "width": 1080,
+   "height": 1080,
+   "fps": 13,
+   "duration_s": 14.46,
+   "size_bytes": 693151,
+   "speedup": 310,
+   "scaling": {
+    "stretch": "asinh",
+    "asinh_a": 0.08,
+    "flare_capped": false,
+    "vmin": 0.3447,
+    "vmax": 3253.122,
+    "percentiles": [
+     1.0,
+     99.95
+    ],
+    "cmap": "sdoaia131"
+   },
+   "archived": false
+  },
+  "links": {
+   "ads": "https://ui.adsabs.harvard.edu/search/q=full%3A%28%222022%20August%2019%22%20OR%20%2219%20August%202022%22%20OR%20%22SOL2022-08-19%22%29%20abs%3A%28flare%20OR%20eruption%20OR%20filament%20OR%20jet%29&sort=citation_count%20desc",
+   "solarmonitor": "https://solarmonitor.org/?date=20220819"
+  },
+  "recipe": {
+   "ticket": "tickets/2026-12-12.json",
+   "command": "sundaily fetch 2026-12-12"
+  },
+  "qc": {
+   "frames": 188,
+   "gaps": 0,
+   "longest_gap_s": 24.0,
+   "brightness_jump_median": 0.0092,
+   "brightness_jump_max": 0.079,
+   "nan_fraction_max": 0.0
+  },
+  "notes": {},
+  "pipeline": {
+   "version": "0.1.0",
+   "sha": "c6c55ff",
+   "run_url": "https://github.com/songsolarphysics/sun-daily/actions/runs/48988306483",
+   "generated": "2026-12-12T15:02:06"
+  },
+  "download": {
+   "files": 188,
+   "bytes": 71539200
+  },
+  "timing_s": {
+   "fetch": 287,
+   "process": 9
+  }
+ },
+ {
   "id": "2026-12-11",
   "date": "2026-12-11",
   "title": "M1.6 flare",
