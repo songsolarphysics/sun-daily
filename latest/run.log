@@ -1,10 +1,16 @@
-15:27:52 INFO    sun-daily 0.1.0  date 2026-12-11  seed 20261211  order ['eui_hri', 'aia_closeup', 'aia_synoptic']
-15:27:52 INFO    ticket: EUI/HRI 174 Å sequence, 10 s cadence | 2024-04-15T01:00:00 -> 2024-04-15T01:44:55 | {'descriptor': 'eui-hrieuvopn-image', 'stride': 2}
-15:27:53 WARNING ticket failed: https://soar.esac.esa.int/soar-sl-tap/tap/sync returned invalid JSON: '<html class="ltr" dir="ltr" lang="en-GB">\n<head>\n<meta http-equiv="X-UA-Compatible" content="IE=edge" />\n<meta charset="UTF-8" />\n<title>ESDC Archives - downtime</title>\n<meta content="initial-scale=1'
-15:27:53 INFO    ticket: EUI/HRI 174 Å sequence, 10 s cadence | 2024-09-25T07:38:11 -> 2024-09-25T08:23:11 | {'descriptor': 'eui-hrieuv174-image', 'stride': 1}
-15:27:55 WARNING ticket failed: https://soar.esac.esa.int/soar-sl-tap/tap/sync returned invalid JSON: '<html class="ltr" dir="ltr" lang="en-GB">\n<head>\n<meta http-equiv="X-UA-Compatible" content="IE=edge" />\n<meta charset="UTF-8" />\n<title>ESDC Archives - downtime</title>\n<meta content="initial-scale=1'
-15:27:57 INFO    HEK draw 1: 2013-12-11 +30d  20 flares >= M1.0
-15:27:57 INFO    ticket: M1.6 flare | 2013-12-22T21:43:00 -> 2013-12-22T22:58:00 | {'wavelength': 171, 'cadence_s': 24, 'fov_arcsec': 480.0, 'center_hpc': [0.0, 32.5], 't_ref': '2013-12-22T22:08:00', 'tracking': True}
-15:28:02 INFO    JSOC: 188 records for aia.lev1_euv_12s 171 Å, exporting 480" cut-outs
-15:32:10 INFO    rendered 1080x1080, 188 frames at 13 fps = 14.5s, 7.9 MB
-15:32:10 INFO    done: M1.6 flare, peaking at 22:08 UT on 22 December 2013. AIA 171 Å, 480″ field of view (343 Mm), one frame every 24 s. 75 minutes of the Sun in 14 seconds.
+14:56:42 INFO    sun-daily 0.1.0  date 2026-12-12  seed 20261212  order ['eui_hri', 'aia_closeup', 'aia_synoptic']
+14:56:42 INFO    ticket: EUI/HRI 174 Å sequence, 10 s cadence | 2026-03-05T18:14:28 -> 2026-03-05T18:59:28 | {'descriptor': 'eui-hrieuv174-image', 'stride': 1}
+14:56:43 WARNING ticket failed: https://soar.esac.esa.int/soar-sl-tap/tap/sync returned invalid JSON: '<html class="ltr" dir="ltr" lang="en-GB">\n<head>\n<meta http-equiv="X-UA-Compatible" content="IE=edge" />\n<meta charset="UTF-8" />\n<title>ESDC Archives - downtime</title>\n<meta content="initial-scale=1'
+14:56:43 INFO    ticket: EUI/HRI 174 Å sequence, 10 s cadence | 2025-10-06T08:39:12 -> 2025-10-06T09:24:12 | {'descriptor': 'eui-hrieuv174-image', 'stride': 2}
+14:56:44 WARNING ticket failed: https://soar.esac.esa.int/soar-sl-tap/tap/sync returned invalid JSON: '<html class="ltr" dir="ltr" lang="en-GB">\n<head>\n<meta http-equiv="X-UA-Compatible" content="IE=edge" />\n<meta charset="UTF-8" />\n<title>ESDC Archives - downtime</title>\n<meta content="initial-scale=1'
+14:56:45 INFO    HEK returned no fl events; asking again (1/2)
+14:56:49 INFO    HEK returned no fl events; asking again (2/2)
+14:56:57 INFO    HEK draw 1: 2016-06-03 +30d  0 flares >= M1.0
+14:56:58 INFO    HEK returned no fl events; asking again (1/2)
+14:57:01 INFO    HEK returned no fl events; asking again (2/2)
+14:57:09 INFO    HEK draw 2: 2018-01-10 +30d  0 flares >= M1.0
+14:57:10 INFO    HEK draw 3: 2022-07-25 +30d  12 flares >= M1.0
+14:57:10 INFO    ticket: M1.6 flare in AR 13078 | 2022-08-19T04:19:00 -> 2022-08-19T05:34:00 | {'wavelength': 131, 'cadence_s': 24, 'fov_arcsec': 480.0, 'center_hpc': [628.9, -495.4], 't_ref': '2022-08-19T04:44:00', 'tracking': True}
+14:57:14 INFO    JSOC: 188 records for aia.lev1_euv_12s 131 Å, exporting 480" cut-outs
+15:02:06 INFO    rendered 1080x1080, 188 frames at 13 fps = 14.5s, 0.7 MB
+15:02:06 INFO    done: M1.6 flare in active region 13078, peaking at 04:44 UT on 19 August 2022. AIA 131 Å, 481″ field of view (353 Mm), one frame every 24 s. 75 minutes of the Sun in 14 seconds.

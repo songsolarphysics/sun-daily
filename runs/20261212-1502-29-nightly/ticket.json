@@ -1,0 +1,35 @@
+{
+  "source": "aia_closeup",
+  "title": "M1.6 flare in AR 13078",
+  "t_start": "2022-08-19T04:19:00",
+  "t_end": "2022-08-19T05:34:00",
+  "event": {
+    "type": "FL",
+    "catalog": "HEK / SSW Latest Events",
+    "id": "SOL2022-08-19T04:10:00L031C117",
+    "start": "2022-08-19T04:10:00",
+    "peak": "2022-08-19T04:44:00",
+    "end": "2022-08-19T05:01:01",
+    "goes_class": "M1.6",
+    "ar": 13078,
+    "hpc_x": 628.9,
+    "hpc_y": -495.4,
+    "hgs_lon": 48.0,
+    "hgs_lat": -27.0,
+    "description": null
+  },
+  "params": {
+    "wavelength": 131,
+    "cadence_s": 24,
+    "fov_arcsec": 480.0,
+    "center_hpc": [
+      628.9,
+      -495.4
+    ],
+    "t_ref": "2022-08-19T04:44:00",
+    "tracking": true
+  },
+  "reason": "drawn from HEK flares >= M1.0 in a random window of the SDO era",
+  "date": "2026-12-12",
+  "seed": 20261212
+}

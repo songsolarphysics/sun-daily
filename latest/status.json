@@ -1,11 +1,11 @@
 {
  "ok": true,
- "date": "2026-12-11",
- "seed": 20261211,
- "started": "2026-12-11T15:27:52",
+ "date": "2026-12-12",
+ "seed": 20261212,
+ "started": "2026-12-12T14:56:42",
  "source": "aia_closeup",
- "title": "M1.6 flare",
- "finished": "2026-12-11T15:32:10",
+ "title": "M1.6 flare in AR 13078",
+ "finished": "2026-12-12T15:02:06",
  "attempts": [
   {
    "source": "eui_hri",
@@ -22,7 +22,7 @@
   {
    "source": "aia_closeup",
    "result": "ok",
-   "title": "M1.6 flare"
+   "title": "M1.6 flare in AR 13078"
   }
  ]
 }
