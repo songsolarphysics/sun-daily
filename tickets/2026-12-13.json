@@ -1,0 +1,35 @@
+{
+  "source": "aia_closeup",
+  "title": "M3.0 flare",
+  "t_start": "2023-04-06T05:24:00",
+  "t_end": "2023-04-06T06:25:00",
+  "event": {
+    "type": "FL",
+    "catalog": "HEK / SSW Latest Events",
+    "id": "SOL2023-04-06T05:36:00L103C111",
+    "start": "2023-04-06T05:36:00",
+    "peak": "2023-04-06T05:53:00",
+    "end": "2023-04-06T06:10:46",
+    "goes_class": "M3.0",
+    "ar": null,
+    "hpc_x": -894.0,
+    "hpc_y": -336.5,
+    "hgs_lon": -87.0,
+    "hgs_lat": -21.0,
+    "description": null
+  },
+  "params": {
+    "wavelength": 131,
+    "cadence_s": 24,
+    "fov_arcsec": 480.0,
+    "center_hpc": [
+      -894.0,
+      -336.5
+    ],
+    "t_ref": "2023-04-06T05:53:00",
+    "tracking": false
+  },
+  "reason": "drawn from HEK flares >= M1.0 in a random window of the SDO era",
+  "date": "2026-12-13",
+  "seed": 20261213
+}
