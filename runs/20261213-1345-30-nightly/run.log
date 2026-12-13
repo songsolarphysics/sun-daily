@@ -1,0 +1,12 @@
+13:39:31 INFO    sun-daily 0.1.0  date 2026-12-13  seed 20261213  order ['eui_hri', 'aia_closeup', 'aia_synoptic']
+13:39:31 INFO    ticket: EUI/HRI 174 Å sequence, 12 s cadence | 2024-10-15T09:13:37 -> 2024-10-15T09:58:37 | {'descriptor': 'eui-hrieuv174-image', 'stride': 2}
+13:39:33 WARNING ticket failed: https://soar.esac.esa.int/soar-sl-tap/tap/sync returned invalid JSON: '<html class="ltr" dir="ltr" lang="en-GB">\n<head>\n<meta http-equiv="X-UA-Compatible" content="IE=edge" />\n<meta charset="UTF-8" />\n<title>ESDC Archives - downtime</title>\n<meta content="initial-scale=1'
+13:39:33 INFO    ticket: EUI/HRI 174 Å sequence, 16 s cadence | 2025-11-28T10:19:38 -> 2025-11-28T11:04:38 | {'descriptor': 'eui-hrieuv174-image', 'stride': 1}
+13:39:34 WARNING ticket failed: https://soar.esac.esa.int/soar-sl-tap/tap/sync returned invalid JSON: '<html class="ltr" dir="ltr" lang="en-GB">\n<head>\n<meta http-equiv="X-UA-Compatible" content="IE=edge" />\n<meta charset="UTF-8" />\n<title>ESDC Archives - downtime</title>\n<meta content="initial-scale=1'
+13:39:35 INFO    HEK draw 1: 2023-04-01 +30d  9 flares >= M1.0
+13:39:35 INFO    ticket: M3.0 flare | 2023-04-06T05:24:00 -> 2023-04-06T06:25:00 | {'wavelength': 131, 'cadence_s': 24, 'fov_arcsec': 480.0, 'center_hpc': [-894.0, -336.5], 't_ref': '2023-04-06T05:53:00', 'tracking': False}
+13:39:40 INFO    JSOC: 153 records for aia.lev1_euv_12s 131 Å, exporting 480" cut-outs
+13:45:08 INFO    exposure control: 40 short exposures, 4 long frames composited, 145 frames kept
+13:45:08 INFO    scaling: flare-dominated sequence, vmax 3340 -> 2137 (quiet bright level 85)
+13:45:25 INFO    rendered 1080x1080, 145 frames at 10 fps = 14.5s, 9.5 MB
+13:45:25 INFO    done: M3.0 flare, peaking at 05:53 UT on 6 April 2023. AIA 131 Å, 481″ field of view (349 Mm), one frame every 24 s. 61 minutes of the Sun in 14 seconds.

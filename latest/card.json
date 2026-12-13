@@ -1,8 +1,8 @@
 {
- "id": "2026-12-12",
- "date": "2026-12-12",
- "title": "M1.6 flare in AR 13078",
- "caption": "M1.6 flare in active region 13078, peaking at 04:44 UT on 19 August 2022. AIA 131 Å, 481″ field of view (353 Mm), one frame every 24 s. 75 minutes of the Sun in 14 seconds.",
+ "id": "2026-12-13",
+ "date": "2026-12-13",
+ "title": "M3.0 flare",
+ "caption": "M3.0 flare, peaking at 05:53 UT on 6 April 2023. AIA 131 Å, 481″ field of view (349 Mm), one frame every 24 s. 61 minutes of the Sun in 14 seconds.",
  "source": "aia_closeup",
  "source_name": "SDO/AIA close-up",
  "instrument": "SDO/AIA",
@@ -10,57 +10,57 @@
  "event": {
   "type": "FL",
   "catalog": "HEK / SSW Latest Events",
-  "id": "SOL2022-08-19T04:10:00L031C117",
-  "start": "2022-08-19T04:10:00",
-  "peak": "2022-08-19T04:44:00",
-  "end": "2022-08-19T05:01:01",
-  "goes_class": "M1.6",
-  "ar": 13078,
-  "hpc_x": 628.9,
-  "hpc_y": -495.4,
-  "hgs_lon": 48.0,
-  "hgs_lat": -27.0,
+  "id": "SOL2023-04-06T05:36:00L103C111",
+  "start": "2023-04-06T05:36:00",
+  "peak": "2023-04-06T05:53:00",
+  "end": "2023-04-06T06:10:46",
+  "goes_class": "M3.0",
+  "ar": null,
+  "hpc_x": -894.0,
+  "hpc_y": -336.5,
+  "hgs_lon": -87.0,
+  "hgs_lat": -21.0,
   "description": null
  },
  "reason": "drawn from HEK flares >= M1.0 in a random window of the SDO era",
  "obs": {
   "observer": "SDO",
-  "dsun_au": 1.012,
-  "t_start": "2022-08-19T04:19:08",
-  "t_end": "2022-08-19T05:33:56",
-  "frames": 188,
+  "dsun_au": 1.001,
+  "t_start": "2023-04-06T05:24:08",
+  "t_end": "2023-04-06T06:24:56",
+  "frames": 145,
   "cadence_s": 24.0,
-  "span_min": 74.8,
+  "span_min": 60.8,
   "fov_arcsec": [
    480.6,
    480.6
   ],
   "fov_mm": [
-   352.8,
-   352.8
+   348.8,
+   348.8
   ],
-  "km_per_px": 441.0,
+  "km_per_px": 436.0,
   "center_hpc": [
-   628.9,
-   -495.4
+   -894.0,
+   -336.5
   ],
   "roll_deg": 0.0
  },
  "clip": {
-  "file": "clips/2026-12-12.mp4",
-  "poster": "posters/2026-12-12.jpg",
+  "file": "clips/2026-12-13.mp4",
+  "poster": "posters/2026-12-13.jpg",
   "width": 1080,
   "height": 1080,
-  "fps": 13,
-  "duration_s": 14.46,
-  "size_bytes": 693151,
-  "speedup": 310,
+  "fps": 10,
+  "duration_s": 14.5,
+  "size_bytes": 9468400,
+  "speedup": 252,
   "scaling": {
    "stretch": "asinh",
-   "asinh_a": 0.08,
-   "flare_capped": false,
-   "vmin": 0.3447,
-   "vmax": 3253.122,
+   "asinh_a": 0.01,
+   "flare_capped": true,
+   "vmin": 0.0,
+   "vmax": 2136.9444,
    "percentiles": [
     1.0,
     99.95
@@ -69,34 +69,40 @@
   }
  },
  "links": {
-  "ads": "https://ui.adsabs.harvard.edu/search/q=full%3A%28%222022%20August%2019%22%20OR%20%2219%20August%202022%22%20OR%20%22SOL2022-08-19%22%29%20abs%3A%28flare%20OR%20eruption%20OR%20filament%20OR%20jet%29&sort=citation_count%20desc",
-  "solarmonitor": "https://solarmonitor.org/?date=20220819"
+  "ads": "https://ui.adsabs.harvard.edu/search/q=full%3A%28%222023%20April%206%22%20OR%20%226%20April%202023%22%20OR%20%22SOL2023-04-06%22%29%20abs%3A%28flare%20OR%20eruption%20OR%20filament%20OR%20jet%29&sort=citation_count%20desc",
+  "solarmonitor": "https://solarmonitor.org/?date=20230406"
  },
  "recipe": {
-  "ticket": "tickets/2026-12-12.json",
-  "command": "sundaily fetch 2026-12-12"
+  "ticket": "tickets/2026-12-13.json",
+  "command": "sundaily fetch 2026-12-13"
  },
  "qc": {
-  "frames": 188,
+  "frames": 145,
   "gaps": 0,
-  "longest_gap_s": 24.0,
-  "brightness_jump_median": 0.0092,
-  "brightness_jump_max": 0.079,
+  "longest_gap_s": 50.2,
+  "brightness_jump_median": 0.014,
+  "brightness_jump_max": 0.278,
   "nan_fraction_max": 0.0
  },
- "notes": {},
+ "notes": {
+  "exposures": {
+   "frames_read": 153,
+   "short_exposures": 40,
+   "long_frames_composited": 4
+  }
+ },
  "pipeline": {
   "version": "0.1.0",
   "sha": "c6c55ff",
-  "run_url": "https://github.com/songsolarphysics/sun-daily/actions/runs/48988306483",
-  "generated": "2026-12-12T15:02:06"
+  "run_url": "https://github.com/songsolarphysics/sun-daily/actions/runs/49116530497",
+  "generated": "2026-12-13T13:45:25"
  },
  "download": {
-  "files": 188,
-  "bytes": 71539200
+  "files": 153,
+  "bytes": 54993600
  },
  "timing_s": {
-  "fetch": 287,
-  "process": 9
+  "fetch": 329,
+  "process": 21
  }
 }
