@@ -1,0 +1,10 @@
+14:35:15 INFO    sun-daily 0.1.0  date 2026-12-14  seed 20261214  order ['eui_hri', 'aia_synoptic', 'aia_closeup']
+14:35:15 INFO    ticket: EUI/HRI 174 Å sequence, 10 s cadence | 2023-04-23T12:04:27 -> 2023-04-23T12:49:27 | {'descriptor': 'eui-hrieuv174-image', 'stride': 2}
+14:35:16 WARNING ticket failed: https://soar.esac.esa.int/soar-sl-tap/tap/sync returned invalid JSON: '<html class="ltr" dir="ltr" lang="en-GB">\n<head>\n<meta http-equiv="X-UA-Compatible" content="IE=edge" />\n<meta charset="UTF-8" />\n<title>ESDC Archives - downtime</title>\n<meta content="initial-scale=1'
+14:35:16 INFO    ticket: EUI/HRI 174 Å sequence, 10 s cadence | 2026-08-20T08:08:18 -> 2026-08-20T08:53:18 | {'descriptor': 'eui-hrieuv174-image', 'stride': 2}
+14:35:17 WARNING ticket failed: https://soar.esac.esa.int/soar-sl-tap/tap/sync returned invalid JSON: '<html class="ltr" dir="ltr" lang="en-GB">\n<head>\n<meta http-equiv="X-UA-Compatible" content="IE=edge" />\n<meta charset="UTF-8" />\n<title>ESDC Archives - downtime</title>\n<meta content="initial-scale=1'
+14:35:18 INFO    HEK draw 1: 2010-10-28 +60d  1 flares >= M5.0
+14:35:18 INFO    ticket: M5.4 flare, full disk | 2010-11-06T14:56:00 -> 2010-11-06T17:56:00 | {'wavelength': 171, 'cadence_s': 120, 'center_hpc': [0.0, 0.0]}
+14:35:30 INFO    downloaded 91/91 files, 114 MB in 12s
+14:35:38 INFO    rendered 1080x1080, 91 frames at 8 fps = 11.4s, 2.3 MB
+14:35:38 INFO    done: M5.4 flare, peaking at 15:36 UT on 6 November 2010. AIA 171 Å, 2458″ field of view (1767 Mm), one frame every 120 s. 180 minutes of the Sun in 11 seconds.

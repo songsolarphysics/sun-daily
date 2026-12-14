@@ -1,0 +1,28 @@
+{
+ "ok": true,
+ "date": "2026-12-14",
+ "seed": 20261214,
+ "started": "2026-12-14T14:35:15",
+ "source": "aia_synoptic",
+ "title": "M5.4 flare, full disk",
+ "finished": "2026-12-14T14:35:38",
+ "attempts": [
+  {
+   "source": "eui_hri",
+   "result": "failed",
+   "title": "EUI/HRI 174 \u00c5 sequence, 10 s cadence",
+   "why": "https://soar.esac.esa.int/soar-sl-tap/tap/sync returned invalid JSON: '<html class=\"ltr\" dir=\"ltr\" lang=\"en-GB\">\\n<head>\\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" />\\n<meta charset=\"UTF-8\" />\\n<title>ESDC Archives - downtime</title>\\n<meta content=\"initial-scale=1'"
+  },
+  {
+   "source": "eui_hri",
+   "result": "failed",
+   "title": "EUI/HRI 174 \u00c5 sequence, 10 s cadence",
+   "why": "https://soar.esac.esa.int/soar-sl-tap/tap/sync returned invalid JSON: '<html class=\"ltr\" dir=\"ltr\" lang=\"en-GB\">\\n<head>\\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" />\\n<meta charset=\"UTF-8\" />\\n<title>ESDC Archives - downtime</title>\\n<meta content=\"initial-scale=1'"
+  },
+  {
+   "source": "aia_synoptic",
+   "result": "ok",
+   "title": "M5.4 flare, full disk"
+  }
+ ]
+}

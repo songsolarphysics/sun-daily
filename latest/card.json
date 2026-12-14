@@ -1,108 +1,102 @@
 {
- "id": "2026-12-13",
- "date": "2026-12-13",
- "title": "M3.0 flare",
- "caption": "M3.0 flare, peaking at 05:53 UT on 6 April 2023. AIA 131 Å, 481″ field of view (349 Mm), one frame every 24 s. 61 minutes of the Sun in 14 seconds.",
- "source": "aia_closeup",
- "source_name": "SDO/AIA close-up",
+ "id": "2026-12-14",
+ "date": "2026-12-14",
+ "title": "M5.4 flare, full disk",
+ "caption": "M5.4 flare, peaking at 15:36 UT on 6 November 2010. AIA 171 Å, 2458″ field of view (1767 Mm), one frame every 120 s. 180 minutes of the Sun in 11 seconds.",
+ "source": "aia_synoptic",
+ "source_name": "SDO/AIA full disk",
  "instrument": "SDO/AIA",
- "label": "AIA 131 Å",
+ "label": "AIA 171 Å",
  "event": {
   "type": "FL",
   "catalog": "HEK / SSW Latest Events",
-  "id": "SOL2023-04-06T05:36:00L103C111",
-  "start": "2023-04-06T05:36:00",
-  "peak": "2023-04-06T05:53:00",
-  "end": "2023-04-06T06:10:46",
-  "goes_class": "M3.0",
+  "id": "SOL2010-11-06T15:27:00L207C110",
+  "start": "2010-11-06T15:27:00",
+  "peak": "2010-11-06T15:36:00",
+  "end": "2010-11-06T15:44:00",
+  "goes_class": "M5.4",
   "ar": null,
-  "hpc_x": -894.0,
-  "hpc_y": -336.5,
-  "hgs_lon": -87.0,
-  "hgs_lat": -21.0,
+  "hpc_x": -772.7,
+  "hpc_y": -363.0,
+  "hgs_lon": -58.0,
+  "hgs_lat": -20.0,
   "description": null
  },
- "reason": "drawn from HEK flares >= M1.0 in a random window of the SDO era",
+ "reason": "drawn from HEK flares >= M5.0 in a random 60-day window",
  "obs": {
   "observer": "SDO",
-  "dsun_au": 1.001,
-  "t_start": "2023-04-06T05:24:08",
-  "t_end": "2023-04-06T06:24:56",
-  "frames": 145,
-  "cadence_s": 24.0,
-  "span_min": 60.8,
+  "dsun_au": 0.991,
+  "t_start": "2010-11-06T14:56:01",
+  "t_end": "2010-11-06T17:56:01",
+  "frames": 91,
+  "cadence_s": 120.0,
+  "span_min": 180.0,
   "fov_arcsec": [
-   480.6,
-   480.6
+   2457.6,
+   2457.6
   ],
   "fov_mm": [
-   348.8,
-   348.8
+   1766.5,
+   1766.5
   ],
-  "km_per_px": 436.0,
+  "km_per_px": 1725.1,
   "center_hpc": [
-   -894.0,
-   -336.5
+   0.0,
+   0.0
   ],
   "roll_deg": 0.0
  },
  "clip": {
-  "file": "clips/2026-12-13.mp4",
-  "poster": "posters/2026-12-13.jpg",
+  "file": "clips/2026-12-14.mp4",
+  "poster": "posters/2026-12-14.jpg",
   "width": 1080,
   "height": 1080,
-  "fps": 10,
-  "duration_s": 14.5,
-  "size_bytes": 9468400,
-  "speedup": 252,
+  "fps": 8,
+  "duration_s": 11.38,
+  "size_bytes": 2291033,
+  "speedup": 949,
   "scaling": {
    "stretch": "asinh",
-   "asinh_a": 0.01,
-   "flare_capped": true,
-   "vmin": 0.0,
-   "vmax": 2136.9444,
+   "asinh_a": 0.02,
+   "flare_capped": false,
+   "vmin": -0.0937,
+   "vmax": 1817.2538,
    "percentiles": [
-    1.0,
+    0.5,
     99.95
    ],
-   "cmap": "sdoaia131"
+   "cmap": "sdoaia171"
   }
  },
  "links": {
-  "ads": "https://ui.adsabs.harvard.edu/search/q=full%3A%28%222023%20April%206%22%20OR%20%226%20April%202023%22%20OR%20%22SOL2023-04-06%22%29%20abs%3A%28flare%20OR%20eruption%20OR%20filament%20OR%20jet%29&sort=citation_count%20desc",
-  "solarmonitor": "https://solarmonitor.org/?date=20230406"
+  "ads": "https://ui.adsabs.harvard.edu/search/q=full%3A%28%222010%20November%206%22%20OR%20%226%20November%202010%22%20OR%20%22SOL2010-11-06%22%29%20abs%3A%28flare%20OR%20eruption%20OR%20filament%20OR%20jet%29&sort=citation_count%20desc",
+  "solarmonitor": "https://solarmonitor.org/?date=20101106"
  },
  "recipe": {
-  "ticket": "tickets/2026-12-13.json",
-  "command": "sundaily fetch 2026-12-13"
+  "ticket": "tickets/2026-12-14.json",
+  "command": "sundaily fetch 2026-12-14"
  },
  "qc": {
-  "frames": 145,
+  "frames": 91,
   "gaps": 0,
-  "longest_gap_s": 50.2,
-  "brightness_jump_median": 0.014,
-  "brightness_jump_max": 0.278,
+  "longest_gap_s": 120.0,
+  "brightness_jump_median": 0.001,
+  "brightness_jump_max": 0.01,
   "nan_fraction_max": 0.0
  },
- "notes": {
-  "exposures": {
-   "frames_read": 153,
-   "short_exposures": 40,
-   "long_frames_composited": 4
-  }
- },
+ "notes": {},
  "pipeline": {
   "version": "0.1.0",
   "sha": "c6c55ff",
-  "run_url": "https://github.com/songsolarphysics/sun-daily/actions/runs/49116530497",
-  "generated": "2026-12-13T13:45:25"
+  "run_url": "https://github.com/songsolarphysics/sun-daily/actions/runs/49310528309",
+  "generated": "2026-12-14T14:35:38"
  },
  "download": {
-  "files": 153,
-  "bytes": 54993600
+  "files": 91,
+  "bytes": 113734080
  },
  "timing_s": {
-  "fetch": 329,
-  "process": 21
+  "fetch": 12,
+  "process": 8
  }
 }
