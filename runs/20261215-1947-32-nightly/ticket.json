@@ -1,0 +1,24 @@
+{
+  "source": "eui_hri",
+  "title": "Polar Observations campaign, seen from 0.55 au",
+  "t_start": "2025-04-24T22:00:00",
+  "t_end": "2025-04-24T22:29:50",
+  "event": {
+    "type": "OBS",
+    "catalog": "Solar Orbiter Archive (SOAR)",
+    "id": "eui_hri:2025-04-24T22:00:00",
+    "start": "2025-04-24T22:00:00",
+    "end": "2025-04-24T22:29:50",
+    "peak": "2025-04-24T22:14:55",
+    "frames_in_archive": 180,
+    "native_cadence_s": 10.0,
+    "soop": "R_SMALL_HRES_MCAD_Polar-Observations"
+  },
+  "params": {
+    "descriptor": "eui-hrieuvopn-image",
+    "stride": 1
+  },
+  "reason": "drawn from 435 continuous HRI_EUV sequences in the archive",
+  "date": "2026-12-15",
+  "seed": 20261215
+}

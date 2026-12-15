@@ -1,32 +1,24 @@
 {
-  "source": "aia_synoptic",
-  "title": "M5.4 flare, full disk",
-  "t_start": "2010-11-06T14:56:00",
-  "t_end": "2010-11-06T17:56:00",
+  "source": "eui_hri",
+  "title": "Polar Observations campaign, seen from 0.55 au",
+  "t_start": "2025-04-24T22:00:00",
+  "t_end": "2025-04-24T22:29:50",
   "event": {
-    "type": "FL",
-    "catalog": "HEK / SSW Latest Events",
-    "id": "SOL2010-11-06T15:27:00L207C110",
-    "start": "2010-11-06T15:27:00",
-    "peak": "2010-11-06T15:36:00",
-    "end": "2010-11-06T15:44:00",
-    "goes_class": "M5.4",
-    "ar": null,
-    "hpc_x": -772.7,
-    "hpc_y": -363.0,
-    "hgs_lon": -58.0,
-    "hgs_lat": -20.0,
-    "description": null
+    "type": "OBS",
+    "catalog": "Solar Orbiter Archive (SOAR)",
+    "id": "eui_hri:2025-04-24T22:00:00",
+    "start": "2025-04-24T22:00:00",
+    "end": "2025-04-24T22:29:50",
+    "peak": "2025-04-24T22:14:55",
+    "frames_in_archive": 180,
+    "native_cadence_s": 10.0,
+    "soop": "R_SMALL_HRES_MCAD_Polar-Observations"
   },
   "params": {
-    "wavelength": 171,
-    "cadence_s": 120,
-    "center_hpc": [
-      0.0,
-      0.0
-    ]
+    "descriptor": "eui-hrieuvopn-image",
+    "stride": 1
   },
-  "reason": "drawn from HEK flares >= M5.0 in a random 60-day window",
-  "date": "2026-12-14",
-  "seed": 20261214
+  "reason": "drawn from 435 continuous HRI_EUV sequences in the archive",
+  "date": "2026-12-15",
+  "seed": 20261215
 }
