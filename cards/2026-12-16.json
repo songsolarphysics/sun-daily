@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-16",
+ "date": "2026-12-16",
+ "title": "Polar Observations campaign, seen from 0.30 au",
+ "caption": "High-cadence observation on 3 April 2025, with Solar Orbiter 0.30 au from the Sun. Observing plan: R_SMALL_HRES_MCAD_Polar-Observations. HRI EUV 174 Å, 1006″ field of view (220 Mm), one frame every 10 s. 45 minutes of the Sun in 14 seconds.",
+ "source": "eui_hri",
+ "source_name": "Solar Orbiter EUI/HRI",
+ "instrument": "Solar Orbiter EUI/HRI_EUV",
+ "label": "HRI_EUV 174 Å",
+ "event": {
+  "type": "OBS",
+  "catalog": "Solar Orbiter Archive (SOAR)",
+  "id": "eui_hri:2025-04-03T12:00:00",
+  "start": "2025-04-03T12:00:00",
+  "end": "2025-04-03T12:59:50",
+  "peak": "2025-04-03T12:29:34",
+  "frames_in_archive": 360,
+  "native_cadence_s": 10.0,
+  "soop": "R_SMALL_HRES_MCAD_Polar-Observations"
+ },
+ "reason": "drawn from 435 continuous HRI_EUV sequences in the archive",
+ "obs": {
+  "observer": "Solar Orbiter",
+  "dsun_au": 0.301,
+  "t_start": "2025-04-03T12:07:14",
+  "t_end": "2025-04-03T12:52:04",
+  "frames": 270,
+  "cadence_s": 10.0,
+  "span_min": 44.8,
+  "fov_arcsec": [
+   1005.6,
+   1003.7
+  ],
+  "fov_mm": [
+   219.9,
+   219.5
+  ],
+  "km_per_px": 215.2,
+  "center_hpc": [
+   -128.7,
+   3297.2
+  ],
+  "roll_deg": 10.43
+ },
+ "clip": {
+  "file": "clips/2026-12-16.mp4",
+  "poster": "posters/2026-12-16.jpg",
+  "width": 1080,
+  "height": 1078,
+  "fps": 19,
+  "duration_s": 14.21,
+  "size_bytes": 2130376,
+  "speedup": 189,
+  "scaling": {
+   "stretch": "asinh",
+   "asinh_a": 0.05,
+   "flare_capped": false,
+   "vmin": 1564.3872,
+   "vmax": 5164.874,
+   "percentiles": [
+    1.0,
+    99.9
+   ],
+   "cmap": "solar orbiterhri_euv174"
+  }
+ },
+ "links": {
+  "soar": "https://soar.esac.esa.int/soar/"
+ },
+ "recipe": {
+  "ticket": "tickets/2026-12-16.json",
+  "command": "sundaily fetch 2026-12-16"
+ },
+ "qc": {
+  "frames": 270,
+  "gaps": 0,
+  "longest_gap_s": 10.0,
+  "brightness_jump_median": 0.0001,
+  "brightness_jump_max": 0.002,
+  "nan_fraction_max": 0.0
+ },
+ "notes": {
+  "stabilisation": {
+   "frames": 270,
+   "rms_step_px": 0.272,
+   "total_drift_px": [
+    0.2,
+    2.1
+   ],
+   "residual_rms_step_px": 0.175,
+   "rejected_steps": 0
+  }
+ },
+ "pipeline": {
+  "version": "0.1.0",
+  "sha": "c6c55ff",
+  "run_url": "https://github.com/songsolarphysics/sun-daily/actions/runs/49789680769",
+  "generated": "2026-12-16T11:58:34"
+ },
+ "download": {
+  "files": 270,
+  "bytes": 1612751040
+ },
+ "timing_s": {
+  "fetch": 383,
+  "process": 93
+ }
+}
