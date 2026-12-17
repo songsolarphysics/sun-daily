@@ -1,16 +1,16 @@
 {
  "ok": true,
- "date": "2026-12-16",
- "seed": 20261216,
- "started": "2026-12-16T11:50:39",
+ "date": "2026-12-17",
+ "seed": 20261217,
+ "started": "2026-12-17T06:12:56",
  "source": "eui_hri",
- "title": "Polar Observations campaign, seen from 0.30 au",
- "finished": "2026-12-16T11:58:34",
+ "title": "Polar Observations campaign, seen from 0.37 au",
+ "finished": "2026-12-17T06:17:17",
  "attempts": [
   {
    "source": "eui_hri",
    "result": "ok",
-   "title": "Polar Observations campaign, seen from 0.30 au"
+   "title": "Polar Observations campaign, seen from 0.37 au"
   }
  ]
 }

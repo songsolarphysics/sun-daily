@@ -1,24 +1,24 @@
 {
   "source": "eui_hri",
-  "title": "Polar Observations campaign, seen from 0.30 au",
-  "t_start": "2025-04-03T12:07:04",
-  "t_end": "2025-04-03T12:52:04",
+  "title": "Polar Observations campaign, seen from 0.37 au",
+  "t_start": "2023-10-17T18:34:47",
+  "t_end": "2023-10-17T19:19:47",
   "event": {
     "type": "OBS",
     "catalog": "Solar Orbiter Archive (SOAR)",
-    "id": "eui_hri:2025-04-03T12:00:00",
-    "start": "2025-04-03T12:00:00",
-    "end": "2025-04-03T12:59:50",
-    "peak": "2025-04-03T12:29:34",
-    "frames_in_archive": 360,
-    "native_cadence_s": 10.0,
+    "id": "eui_hri:2023-10-17T18:30:00",
+    "start": "2023-10-17T18:30:00",
+    "end": "2023-10-17T19:29:52",
+    "peak": "2023-10-17T18:57:17",
+    "frames_in_archive": 450,
+    "native_cadence_s": 8.0,
     "soop": "R_SMALL_HRES_MCAD_Polar-Observations"
   },
   "params": {
     "descriptor": "eui-hrieuvopn-image",
-    "stride": 1
+    "stride": 2
   },
   "reason": "drawn from 435 continuous HRI_EUV sequences in the archive",
-  "date": "2026-12-16",
-  "seed": 20261216
+  "date": "2026-12-17",
+  "seed": 20261217
 }
