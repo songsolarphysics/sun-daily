@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-18",
+ "date": "2026-12-18",
+ "title": "M3.2 flare in AR 12297",
+ "caption": "M3.2 flare in active region 12297, peaking at 04:46 UT on 12 March 2015. AIA 131 Å, 481″ field of view (346 Mm), one frame every 12 s. 49 minutes of the Sun in 14 seconds.",
+ "source": "aia_closeup",
+ "source_name": "SDO/AIA close-up",
+ "instrument": "SDO/AIA",
+ "label": "AIA 131 Å",
+ "event": {
+  "type": "FL",
+  "catalog": "HEK / SSW Latest Events",
+  "id": "SOL2015-03-12T04:41:00L197C105",
+  "start": "2015-03-12T04:41:00",
+  "peak": "2015-03-12T04:46:00",
+  "end": "2015-03-12T04:50:00",
+  "goes_class": "M3.2",
+  "ar": 12297,
+  "hpc_x": -178.7,
+  "hpc_y": -133.4,
+  "hgs_lon": -11.0,
+  "hgs_lat": -15.0,
+  "description": null
+ },
+ "reason": "drawn from HEK flares >= M1.0 in a random window of the SDO era",
+ "obs": {
+  "observer": "SDO",
+  "dsun_au": 0.994,
+  "t_start": "2015-03-12T04:29:10",
+  "t_end": "2015-03-12T05:18:10",
+  "frames": 200,
+  "cadence_s": 12.0,
+  "span_min": 49.0,
+  "fov_arcsec": [
+   480.6,
+   480.6
+  ],
+  "fov_mm": [
+   346.4,
+   346.4
+  ],
+  "km_per_px": 432.9,
+  "center_hpc": [
+   -178.7,
+   -133.4
+  ],
+  "roll_deg": 0.0
+ },
+ "clip": {
+  "file": "clips/2026-12-18.mp4",
+  "poster": "posters/2026-12-18.jpg",
+  "width": 1080,
+  "height": 1080,
+  "fps": 14,
+  "duration_s": 14.29,
+  "size_bytes": 1592317,
+  "speedup": 206,
+  "scaling": {
+   "stretch": "asinh",
+   "asinh_a": 0.08,
+   "flare_capped": false,
+   "vmin": 0.6893,
+   "vmax": 1593.0447,
+   "percentiles": [
+    1.0,
+    99.95
+   ],
+   "cmap": "sdoaia131"
+  }
+ },
+ "links": {
+  "ads": "https://ui.adsabs.harvard.edu/search/q=full%3A%28%222015%20March%2012%22%20OR%20%2212%20March%202015%22%20OR%20%22SOL2015-03-12%22%29%20abs%3A%28flare%20OR%20eruption%20OR%20filament%20OR%20jet%29&sort=citation_count%20desc",
+  "solarmonitor": "https://solarmonitor.org/?date=20150312"
+ },
+ "recipe": {
+  "ticket": "tickets/2026-12-18.json",
+  "command": "sundaily fetch 2026-12-18"
+ },
+ "qc": {
+  "frames": 200,
+  "gaps": 0,
+  "longest_gap_s": 24.0,
+  "brightness_jump_median": 0.0038,
+  "brightness_jump_max": 0.617,
+  "nan_fraction_max": 0.0
+ },
+ "notes": {
+  "exposures": {
+   "frames_read": 245,
+   "short_exposures": 45,
+   "long_frames_composited": 49
+  }
+ },
+ "pipeline": {
+  "version": "0.1.0",
+  "sha": "c6c55ff",
+  "run_url": "https://github.com/songsolarphysics/sun-daily/actions/runs/50233842281",
+  "generated": "2026-12-18T05:46:05"
+ },
+ "download": {
+  "files": 246,
+  "bytes": 92053440
+ },
+ "timing_s": {
+  "fetch": 314,
+  "process": 21
+ }
+}
