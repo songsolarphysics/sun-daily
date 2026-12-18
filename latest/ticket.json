@@ -1,24 +1,35 @@
 {
-  "source": "eui_hri",
-  "title": "Polar Observations campaign, seen from 0.37 au",
-  "t_start": "2023-10-17T18:34:47",
-  "t_end": "2023-10-17T19:19:47",
+  "source": "aia_closeup",
+  "title": "M3.2 flare in AR 12297",
+  "t_start": "2015-03-12T04:29:00",
+  "t_end": "2015-03-12T05:18:00",
   "event": {
-    "type": "OBS",
-    "catalog": "Solar Orbiter Archive (SOAR)",
-    "id": "eui_hri:2023-10-17T18:30:00",
-    "start": "2023-10-17T18:30:00",
-    "end": "2023-10-17T19:29:52",
-    "peak": "2023-10-17T18:57:17",
-    "frames_in_archive": 450,
-    "native_cadence_s": 8.0,
-    "soop": "R_SMALL_HRES_MCAD_Polar-Observations"
+    "type": "FL",
+    "catalog": "HEK / SSW Latest Events",
+    "id": "SOL2015-03-12T04:41:00L197C105",
+    "start": "2015-03-12T04:41:00",
+    "peak": "2015-03-12T04:46:00",
+    "end": "2015-03-12T04:50:00",
+    "goes_class": "M3.2",
+    "ar": 12297,
+    "hpc_x": -178.7,
+    "hpc_y": -133.4,
+    "hgs_lon": -11.0,
+    "hgs_lat": -15.0,
+    "description": null
   },
   "params": {
-    "descriptor": "eui-hrieuvopn-image",
-    "stride": 2
+    "wavelength": 131,
+    "cadence_s": 12,
+    "fov_arcsec": 480.0,
+    "center_hpc": [
+      -178.7,
+      -133.4
+    ],
+    "t_ref": "2015-03-12T04:46:00",
+    "tracking": true
   },
-  "reason": "drawn from 435 continuous HRI_EUV sequences in the archive",
-  "date": "2026-12-17",
-  "seed": 20261217
+  "reason": "drawn from HEK flares >= M1.0 in a random window of the SDO era",
+  "date": "2026-12-18",
+  "seed": 20261218
 }

@@ -1,0 +1,35 @@
+{
+  "source": "aia_closeup",
+  "title": "M3.2 flare in AR 12297",
+  "t_start": "2015-03-12T04:29:00",
+  "t_end": "2015-03-12T05:18:00",
+  "event": {
+    "type": "FL",
+    "catalog": "HEK / SSW Latest Events",
+    "id": "SOL2015-03-12T04:41:00L197C105",
+    "start": "2015-03-12T04:41:00",
+    "peak": "2015-03-12T04:46:00",
+    "end": "2015-03-12T04:50:00",
+    "goes_class": "M3.2",
+    "ar": 12297,
+    "hpc_x": -178.7,
+    "hpc_y": -133.4,
+    "hgs_lon": -11.0,
+    "hgs_lat": -15.0,
+    "description": null
+  },
+  "params": {
+    "wavelength": 131,
+    "cadence_s": 12,
+    "fov_arcsec": 480.0,
+    "center_hpc": [
+      -178.7,
+      -133.4
+    ],
+    "t_ref": "2015-03-12T04:46:00",
+    "tracking": true
+  },
+  "reason": "drawn from HEK flares >= M1.0 in a random window of the SDO era",
+  "date": "2026-12-18",
+  "seed": 20261218
+}

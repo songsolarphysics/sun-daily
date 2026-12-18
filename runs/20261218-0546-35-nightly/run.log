@@ -1,0 +1,7 @@
+05:40:25 INFO    sun-daily 0.1.0  date 2026-12-18  seed 20261218  order ['aia_closeup', 'aia_synoptic', 'eui_hri']
+05:40:31 INFO    HEK draw 1: 2015-02-19 +30d  29 flares >= M1.0
+05:40:31 INFO    ticket: M3.2 flare in AR 12297 | 2015-03-12T04:29:00 -> 2015-03-12T05:18:00 | {'wavelength': 131, 'cadence_s': 12, 'fov_arcsec': 480.0, 'center_hpc': [-178.7, -133.4], 't_ref': '2015-03-12T04:46:00', 'tracking': True}
+05:40:36 INFO    JSOC: 246 records for aia.lev1_euv_12s 131 Å, exporting 480" cut-outs
+05:45:56 INFO    exposure control: 45 short exposures, 49 long frames composited, 200 frames kept
+05:46:05 INFO    rendered 1080x1080, 200 frames at 14 fps = 14.3s, 1.6 MB
+05:46:05 INFO    done: M3.2 flare in active region 12297, peaking at 04:46 UT on 12 March 2015. AIA 131 Å, 481″ field of view (346 Mm), one frame every 12 s. 49 minutes of the Sun in 14 seconds.
