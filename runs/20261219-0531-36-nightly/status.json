@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "date": "2026-12-19",
+ "seed": 20261219,
+ "started": "2026-12-19T05:30:14",
+ "source": "aia_synoptic",
+ "title": "X1.2 flare in AR 13947, full disk",
+ "finished": "2026-12-19T05:31:16",
+ "attempts": [
+  {
+   "source": "aia_synoptic",
+   "result": "ok",
+   "title": "X1.2 flare in AR 13947, full disk"
+  }
+ ]
+}

@@ -1,16 +1,16 @@
 {
  "ok": true,
- "date": "2026-12-18",
- "seed": 20261218,
- "started": "2026-12-18T05:40:25",
- "source": "aia_closeup",
- "title": "M3.2 flare in AR 12297",
- "finished": "2026-12-18T05:46:05",
+ "date": "2026-12-19",
+ "seed": 20261219,
+ "started": "2026-12-19T05:30:14",
+ "source": "aia_synoptic",
+ "title": "X1.2 flare in AR 13947, full disk",
+ "finished": "2026-12-19T05:31:16",
  "attempts": [
   {
-   "source": "aia_closeup",
+   "source": "aia_synoptic",
    "result": "ok",
-   "title": "M3.2 flare in AR 12297"
+   "title": "X1.2 flare in AR 13947, full disk"
   }
  ]
 }
