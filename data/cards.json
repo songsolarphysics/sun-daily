@@ -1,5 +1,108 @@
 [
  {
+  "id": "2026-12-20",
+  "date": "2026-12-20",
+  "title": "Coronal jet",
+  "caption": "Coronal jet, reported from 08:26 to 09:12 UT on 18 July 2019. AIA 171 Å, 300″ field of view (221 Mm), one frame every 12 s. 50 minutes of the Sun in 14 seconds.",
+  "source": "aia_closeup",
+  "source_name": "SDO/AIA close-up",
+  "instrument": "SDO/AIA",
+  "label": "AIA 171 Å",
+  "event": {
+   "type": "CJ",
+   "catalog": "HEK / Paul Bryans",
+   "id": "SOL2019-07-18T08:26:37L094C005",
+   "start": "2019-07-18T08:26:37",
+   "peak": "2019-07-18T08:49:33",
+   "end": "2019-07-18T09:12:29",
+   "goes_class": null,
+   "ar": null,
+   "hpc_x": -20.2,
+   "hpc_y": 952.2,
+   "hgs_lon": -15.678343,
+   "hgs_lat": 85.498639,
+   "description": "Blowout jet seen at the north limb"
+  },
+  "reason": "drawn from HEK coronal jets in a random window of the SDO era",
+  "obs": {
+   "observer": "SDO",
+   "dsun_au": 1.017,
+   "t_start": "2019-07-18T08:18:46",
+   "t_end": "2019-07-18T09:08:46",
+   "frames": 251,
+   "cadence_s": 12.0,
+   "span_min": 50.0,
+   "fov_arcsec": [
+    300.3,
+    300.3
+   ],
+   "fov_mm": [
+    221.4,
+    221.4
+   ],
+   "km_per_px": 442.0,
+   "center_hpc": [
+    -20.2,
+    952.2
+   ],
+   "roll_deg": 0.0
+  },
+  "clip": {
+   "file": "clips/2026-12-20.mp4",
+   "poster": "posters/2026-12-20.jpg",
+   "width": 1080,
+   "height": 1080,
+   "fps": 18,
+   "duration_s": 13.94,
+   "size_bytes": 11026400,
+   "speedup": 215,
+   "scaling": {
+    "stretch": "asinh",
+    "asinh_a": 0.08,
+    "flare_capped": false,
+    "vmin": 7.0015,
+    "vmax": 194.0411,
+    "percentiles": [
+     1.0,
+     99.95
+    ],
+    "cmap": "sdoaia171"
+   },
+   "archived": false
+  },
+  "links": {
+   "ads": "https://ui.adsabs.harvard.edu/search/q=full%3A%28%222019%20July%2018%22%20OR%20%2218%20July%202019%22%20OR%20%22SOL2019-07-18%22%29%20abs%3A%28flare%20OR%20eruption%20OR%20filament%20OR%20jet%29&sort=citation_count%20desc",
+   "solarmonitor": "https://solarmonitor.org/?date=20190718"
+  },
+  "recipe": {
+   "ticket": "tickets/2026-12-20.json",
+   "command": "sundaily fetch 2026-12-20"
+  },
+  "qc": {
+   "frames": 251,
+   "gaps": 0,
+   "longest_gap_s": 12.0,
+   "brightness_jump_median": 0.0005,
+   "brightness_jump_max": 0.002,
+   "nan_fraction_max": 0.0
+  },
+  "notes": {},
+  "pipeline": {
+   "version": "0.1.0",
+   "sha": "c6c55ff",
+   "run_url": "https://github.com/songsolarphysics/sun-daily/actions/runs/50585535884",
+   "generated": "2026-12-20T05:27:12"
+  },
+  "download": {
+   "files": 251,
+   "bytes": 50601600
+  },
+  "timing_s": {
+   "fetch": 223,
+   "process": 30
+  }
+ },
+ {
   "id": "2026-12-19",
   "date": "2026-12-19",
   "title": "X1.2 flare in AR 13947, full disk",
