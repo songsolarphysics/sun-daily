@@ -1,15 +1,6 @@
-05:30:14 INFO    sun-daily 0.1.0  date 2026-12-19  seed 20261219  order ['aia_synoptic', 'aia_closeup', 'eui_hri']
-05:30:15 INFO    HEK returned no fl events; asking again (1/2)
-05:30:19 INFO    HEK returned no fl events; asking again (2/2)
-05:30:28 INFO    HEK draw 1: 2018-10-06 +60d  0 flares >= M5.0
-05:30:29 INFO    HEK returned no fl events; asking again (1/2)
-05:30:33 INFO    HEK returned no fl events; asking again (2/2)
-05:30:41 INFO    HEK draw 2: 2019-04-02 +60d  0 flares >= M5.0
-05:30:42 INFO    HEK returned no fl events; asking again (1/2)
-05:30:46 INFO    HEK returned no fl events; asking again (2/2)
-05:30:55 INFO    HEK draw 3: 2021-08-12 +60d  0 flares >= M5.0
-05:31:01 INFO    HEK draw 4: 2024-11-17 +60d  16 flares >= M5.0
-05:31:01 INFO    ticket: X1.2 flare in AR 13947, full disk | 2025-01-03T10:59:00 -> 2025-01-03T13:59:00 | {'wavelength': 171, 'cadence_s': 120, 'center_hpc': [0.0, 0.0]}
-05:31:07 INFO    downloaded 90/90 files, 115 MB in 7s
-05:31:16 INFO    rendered 1080x1080, 90 frames at 8 fps = 11.2s, 3.0 MB
-05:31:16 INFO    done: X1.2 flare in active region 13947, peaking at 11:39 UT on 3 January 2025. AIA 171 Å, 2458″ field of view (1753 Mm), one frame every 120 s. 178 minutes of the Sun in 11 seconds.
+05:22:56 INFO    sun-daily 0.1.0  date 2026-12-20  seed 20261220  order ['aia_closeup', 'eui_hri', 'aia_synoptic']
+05:22:59 INFO    HEK draw 1: 2019-07-04 +60d  4 CJ events
+05:22:59 INFO    ticket: Coronal jet | 2019-07-18T08:18:37 -> 2019-07-18T09:08:37 | {'wavelength': 171, 'cadence_s': 12, 'fov_arcsec': 300.0, 'center_hpc': [-20.2, 952.2], 't_ref': '2019-07-18T08:49:33', 'tracking': False}
+05:23:02 INFO    JSOC: 251 records for aia.lev1_euv_12s 171 Å, exporting 300" cut-outs
+05:27:12 INFO    rendered 1080x1080, 251 frames at 18 fps = 13.9s, 11.0 MB
+05:27:12 INFO    done: Coronal jet, reported from 08:26 to 09:12 UT on 18 July 2019. AIA 171 Å, 300″ field of view (221 Mm), one frame every 12 s. 50 minutes of the Sun in 14 seconds.

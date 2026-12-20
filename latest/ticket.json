@@ -1,32 +1,35 @@
 {
-  "source": "aia_synoptic",
-  "title": "X1.2 flare in AR 13947, full disk",
-  "t_start": "2025-01-03T10:59:00",
-  "t_end": "2025-01-03T13:59:00",
+  "source": "aia_closeup",
+  "title": "Coronal jet",
+  "t_start": "2019-07-18T08:18:37",
+  "t_end": "2019-07-18T09:08:37",
   "event": {
-    "type": "FL",
-    "catalog": "HEK / SSW Latest Events",
-    "id": "SOL2025-01-03T11:29:00L339C079",
-    "start": "2025-01-03T11:29:00",
-    "peak": "2025-01-03T11:39:00",
-    "end": "2025-01-03T11:49:00",
-    "goes_class": "X1.2",
-    "ar": 13947,
-    "hpc_x": -876.1,
-    "hpc_y": 208.6,
-    "hgs_lon": -66.0,
-    "hgs_lat": 11.0,
-    "description": null
+    "type": "CJ",
+    "catalog": "HEK / Paul Bryans",
+    "id": "SOL2019-07-18T08:26:37L094C005",
+    "start": "2019-07-18T08:26:37",
+    "peak": "2019-07-18T08:49:33",
+    "end": "2019-07-18T09:12:29",
+    "goes_class": null,
+    "ar": null,
+    "hpc_x": -20.2,
+    "hpc_y": 952.2,
+    "hgs_lon": -15.678343,
+    "hgs_lat": 85.498639,
+    "description": "Blowout jet seen at the north limb"
   },
   "params": {
     "wavelength": 171,
-    "cadence_s": 120,
+    "cadence_s": 12,
+    "fov_arcsec": 300.0,
     "center_hpc": [
-      0.0,
-      0.0
-    ]
+      -20.2,
+      952.2
+    ],
+    "t_ref": "2019-07-18T08:49:33",
+    "tracking": false
   },
-  "reason": "drawn from HEK flares >= M5.0 in a random 60-day window",
-  "date": "2026-12-19",
-  "seed": 20261219
+  "reason": "drawn from HEK coronal jets in a random window of the SDO era",
+  "date": "2026-12-20",
+  "seed": 20261220
 }
