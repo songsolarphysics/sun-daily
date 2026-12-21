@@ -1,16 +1,16 @@
 {
  "ok": true,
- "date": "2026-12-20",
- "seed": 20261220,
- "started": "2026-12-20T05:22:56",
- "source": "aia_closeup",
- "title": "Coronal jet",
- "finished": "2026-12-20T05:27:12",
+ "date": "2026-12-21",
+ "seed": 20261221,
+ "started": "2026-12-21T05:56:51",
+ "source": "eui_hri",
+ "title": "none campaign, seen from 0.79 au",
+ "finished": "2026-12-21T06:02:36",
  "attempts": [
   {
-   "source": "aia_closeup",
+   "source": "eui_hri",
    "result": "ok",
-   "title": "Coronal jet"
+   "title": "none campaign, seen from 0.79 au"
   }
  ]
 }

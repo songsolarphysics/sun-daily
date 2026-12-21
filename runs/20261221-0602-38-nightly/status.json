@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "date": "2026-12-21",
+ "seed": 20261221,
+ "started": "2026-12-21T05:56:51",
+ "source": "eui_hri",
+ "title": "none campaign, seen from 0.79 au",
+ "finished": "2026-12-21T06:02:36",
+ "attempts": [
+  {
+   "source": "eui_hri",
+   "result": "ok",
+   "title": "none campaign, seen from 0.79 au"
+  }
+ ]
+}

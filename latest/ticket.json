@@ -1,35 +1,24 @@
 {
-  "source": "aia_closeup",
-  "title": "Coronal jet",
-  "t_start": "2019-07-18T08:18:37",
-  "t_end": "2019-07-18T09:08:37",
+  "source": "eui_hri",
+  "title": "none campaign, seen from 0.79 au",
+  "t_start": "2022-02-08T12:19:35",
+  "t_end": "2022-02-08T13:04:35",
   "event": {
-    "type": "CJ",
-    "catalog": "HEK / Paul Bryans",
-    "id": "SOL2019-07-18T08:26:37L094C005",
-    "start": "2019-07-18T08:26:37",
-    "peak": "2019-07-18T08:49:33",
-    "end": "2019-07-18T09:12:29",
-    "goes_class": null,
-    "ar": null,
-    "hpc_x": -20.2,
-    "hpc_y": 952.2,
-    "hgs_lon": -15.678343,
-    "hgs_lat": 85.498639,
-    "description": "Blowout jet seen at the north limb"
+    "type": "OBS",
+    "catalog": "Solar Orbiter Archive (SOAR)",
+    "id": "eui_hri:2022-02-08T12:15:00",
+    "start": "2022-02-08T12:15:00",
+    "end": "2022-02-08T14:24:25",
+    "peak": "2022-02-08T12:42:05",
+    "frames_in_archive": 1344,
+    "native_cadence_s": 5.0,
+    "soop": "none"
   },
   "params": {
-    "wavelength": 171,
-    "cadence_s": 12,
-    "fov_arcsec": 300.0,
-    "center_hpc": [
-      -20.2,
-      952.2
-    ],
-    "t_ref": "2019-07-18T08:49:33",
-    "tracking": false
+    "descriptor": "eui-hrieuv174-image",
+    "stride": 2
   },
-  "reason": "drawn from HEK coronal jets in a random window of the SDO era",
-  "date": "2026-12-20",
-  "seed": 20261220
+  "reason": "drawn from 435 continuous HRI_EUV sequences in the archive",
+  "date": "2026-12-21",
+  "seed": 20261221
 }
