@@ -1,5 +1,114 @@
 [
  {
+  "id": "2026-12-22",
+  "date": "2026-12-22",
+  "title": "Fast Wind campaign, seen from 0.46 au",
+  "caption": "High-cadence observation on 17 October 2024, with Solar Orbiter 0.46 au from the Sun. Observing plan: L_SMALL_HRES_HCAD_Fast-Wind. HRI EUV 174 Å, 1002″ field of view (331 Mm), one frame every 10 s. 45 minutes of the Sun in 14 seconds.",
+  "source": "eui_hri",
+  "source_name": "Solar Orbiter EUI/HRI",
+  "instrument": "Solar Orbiter EUI/HRI_EUV",
+  "label": "HRI_EUV 174 Å",
+  "event": {
+   "type": "OBS",
+   "catalog": "Solar Orbiter Archive (SOAR)",
+   "id": "eui_hri:2024-10-17T11:25:00",
+   "start": "2024-10-17T11:25:00",
+   "end": "2024-10-17T12:24:55",
+   "peak": "2024-10-17T11:48:55",
+   "frames_in_archive": 720,
+   "native_cadence_s": 5.0,
+   "soop": "L_SMALL_HRES_HCAD_Fast-Wind"
+  },
+  "reason": "drawn from 435 continuous HRI_EUV sequences in the archive",
+  "obs": {
+   "observer": "Solar Orbiter",
+   "dsun_au": 0.456,
+   "t_start": "2024-10-17T11:26:27",
+   "t_end": "2024-10-17T12:11:27",
+   "frames": 271,
+   "cadence_s": 10.0,
+   "span_min": 45.0,
+   "fov_arcsec": [
+    1001.7,
+    1003.7
+   ],
+   "fov_mm": [
+    331.0,
+    331.7
+   ],
+   "km_per_px": 325.2,
+   "center_hpc": [
+    174.2,
+    11.7
+   ],
+   "roll_deg": 2.45
+  },
+  "clip": {
+   "file": "clips/2026-12-22.mp4",
+   "poster": "posters/2026-12-22.jpg",
+   "width": 1078,
+   "height": 1080,
+   "fps": 19,
+   "duration_s": 14.26,
+   "size_bytes": 6045062,
+   "speedup": 189,
+   "scaling": {
+    "stretch": "asinh",
+    "asinh_a": 0.05,
+    "flare_capped": false,
+    "vmin": 632.3474,
+    "vmax": 6553.8039,
+    "percentiles": [
+     1.0,
+     99.9
+    ],
+    "cmap": "solar orbiterhri_euv174"
+   },
+   "archived": false
+  },
+  "links": {
+   "soar": "https://soar.esac.esa.int/soar/"
+  },
+  "recipe": {
+   "ticket": "tickets/2026-12-22.json",
+   "command": "sundaily fetch 2026-12-22"
+  },
+  "qc": {
+   "frames": 271,
+   "gaps": 0,
+   "longest_gap_s": 10.0,
+   "brightness_jump_median": 0.0006,
+   "brightness_jump_max": 0.003,
+   "nan_fraction_max": 0.0
+  },
+  "notes": {
+   "stabilisation": {
+    "frames": 271,
+    "rms_step_px": 0.761,
+    "total_drift_px": [
+     4.3,
+     -3.1
+    ],
+    "residual_rms_step_px": 0.278,
+    "rejected_steps": 0
+   }
+  },
+  "pipeline": {
+   "version": "0.1.0",
+   "sha": "c6c55ff",
+   "run_url": "https://github.com/songsolarphysics/sun-daily/actions/runs/50994465462",
+   "generated": "2026-12-22T07:01:00"
+  },
+  "download": {
+   "files": 271,
+   "bytes": 1463371200
+  },
+  "timing_s": {
+   "fetch": 367,
+   "process": 96
+  }
+ },
+ {
   "id": "2026-12-21",
   "date": "2026-12-21",
   "title": "none campaign, seen from 0.79 au",
