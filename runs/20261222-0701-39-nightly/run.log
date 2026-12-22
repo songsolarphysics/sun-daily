@@ -1,0 +1,7 @@
+06:53:17 INFO    sun-daily 0.1.0  date 2026-12-22  seed 20261222  order ['eui_hri', 'aia_closeup', 'aia_synoptic']
+06:53:17 INFO    ticket: EUI/HRI 174 Å sequence, 10 s cadence | 2024-10-17T11:26:25 -> 2024-10-17T12:11:25 | {'descriptor': 'eui-hrieuvopn-image', 'stride': 2}
+06:53:19 INFO    SOAR: 271 files, 1463 MB listed
+06:59:24 INFO    downloaded 271/271 files, 1463 MB in 365s
+07:00:43 INFO    de-jitter: {'frames': 271, 'rms_step_px': 0.761, 'total_drift_px': [4.3, -3.1], 'residual_rms_step_px': 0.278, 'rejected_steps': 0}
+07:01:00 INFO    rendered 1078x1080, 271 frames at 19 fps = 14.3s, 6.0 MB
+07:01:00 INFO    done: High-cadence observation on 17 October 2024, with Solar Orbiter 0.46 au from the Sun. Observing plan: L_SMALL_HRES_HCAD_Fast-Wind. HRI EUV 174 Å, 1002″ field of view (331 Mm), one frame every 10 s. 45 minutes of the Sun in 14 seconds.

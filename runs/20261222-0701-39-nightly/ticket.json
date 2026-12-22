@@ -1,0 +1,24 @@
+{
+  "source": "eui_hri",
+  "title": "Fast Wind campaign, seen from 0.46 au",
+  "t_start": "2024-10-17T11:26:25",
+  "t_end": "2024-10-17T12:11:25",
+  "event": {
+    "type": "OBS",
+    "catalog": "Solar Orbiter Archive (SOAR)",
+    "id": "eui_hri:2024-10-17T11:25:00",
+    "start": "2024-10-17T11:25:00",
+    "end": "2024-10-17T12:24:55",
+    "peak": "2024-10-17T11:48:55",
+    "frames_in_archive": 720,
+    "native_cadence_s": 5.0,
+    "soop": "L_SMALL_HRES_HCAD_Fast-Wind"
+  },
+  "params": {
+    "descriptor": "eui-hrieuvopn-image",
+    "stride": 2
+  },
+  "reason": "drawn from 435 continuous HRI_EUV sequences in the archive",
+  "date": "2026-12-22",
+  "seed": 20261222
+}
