@@ -1,0 +1,35 @@
+{
+  "source": "aia_closeup",
+  "title": "Coronal jet",
+  "t_start": "2012-04-02T16:52:44",
+  "t_end": "2012-04-02T17:25:44",
+  "event": {
+    "type": "CJ",
+    "catalog": "HEK / Solar Jet Hunter",
+    "id": "SOL2012-04-02T17:00:44L065C080",
+    "start": "2012-04-02T17:00:44",
+    "peak": "2012-04-02T17:04:56",
+    "end": "2012-04-02T17:09:08",
+    "goes_class": null,
+    "ar": null,
+    "hpc_x": 949.2,
+    "hpc_y": 180.3,
+    "hgs_lon": 88.511339,
+    "hgs_lat": 10.658672,
+    "description": null
+  },
+  "params": {
+    "wavelength": 304,
+    "cadence_s": 12,
+    "fov_arcsec": 300.0,
+    "center_hpc": [
+      949.2,
+      180.3
+    ],
+    "t_ref": "2012-04-02T17:04:56",
+    "tracking": false
+  },
+  "reason": "drawn from HEK coronal jets in a random window of the SDO era",
+  "date": "2026-12-23",
+  "seed": 20261223
+}
