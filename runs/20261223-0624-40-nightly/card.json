@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-23",
+ "date": "2026-12-23",
+ "title": "Coronal jet",
+ "caption": "Coronal jet, reported from 17:00 to 17:09 UT on 2 April 2012. AIA 304 Å, 300″ field of view (218 Mm), one frame every 12 s. 33 minutes of the Sun in 14 seconds.",
+ "source": "aia_closeup",
+ "source_name": "SDO/AIA close-up",
+ "instrument": "SDO/AIA",
+ "label": "AIA 304 Å",
+ "event": {
+  "type": "CJ",
+  "catalog": "HEK / Solar Jet Hunter",
+  "id": "SOL2012-04-02T17:00:44L065C080",
+  "start": "2012-04-02T17:00:44",
+  "peak": "2012-04-02T17:04:56",
+  "end": "2012-04-02T17:09:08",
+  "goes_class": null,
+  "ar": null,
+  "hpc_x": 949.2,
+  "hpc_y": 180.3,
+  "hgs_lon": 88.511339,
+  "hgs_lat": 10.658672,
+  "description": null
+ },
+ "reason": "drawn from HEK coronal jets in a random window of the SDO era",
+ "obs": {
+  "observer": "SDO",
+  "dsun_au": 1.0,
+  "t_start": "2012-04-02T16:52:45",
+  "t_end": "2012-04-02T17:25:45",
+  "frames": 166,
+  "cadence_s": 12.0,
+  "span_min": 33.0,
+  "fov_arcsec": [
+   300.1,
+   300.1
+  ],
+  "fov_mm": [
+   217.5,
+   217.5
+  ],
+  "km_per_px": 435.1,
+  "center_hpc": [
+   949.2,
+   180.3
+  ],
+  "roll_deg": 0.0
+ },
+ "clip": {
+  "file": "clips/2026-12-23.mp4",
+  "poster": "posters/2026-12-23.jpg",
+  "width": 1080,
+  "height": 1080,
+  "fps": 12,
+  "duration_s": 13.83,
+  "size_bytes": 10676812,
+  "speedup": 143,
+  "scaling": {
+   "stretch": "asinh",
+   "asinh_a": 0.08,
+   "flare_capped": false,
+   "vmin": 1.3789,
+   "vmax": 152.3709,
+   "percentiles": [
+    1.0,
+    99.95
+   ],
+   "cmap": "sdoaia304"
+  }
+ },
+ "links": {
+  "ads": "https://ui.adsabs.harvard.edu/search/q=full%3A%28%222012%20April%202%22%20OR%20%222%20April%202012%22%20OR%20%22SOL2012-04-02%22%29%20abs%3A%28flare%20OR%20eruption%20OR%20filament%20OR%20jet%29&sort=citation_count%20desc",
+  "solarmonitor": "https://solarmonitor.org/?date=20120402"
+ },
+ "recipe": {
+  "ticket": "tickets/2026-12-23.json",
+  "command": "sundaily fetch 2026-12-23"
+ },
+ "qc": {
+  "frames": 166,
+  "gaps": 0,
+  "longest_gap_s": 12.0,
+  "brightness_jump_median": 0.0008,
+  "brightness_jump_max": 0.003,
+  "nan_fraction_max": 0.0
+ },
+ "notes": {},
+ "pipeline": {
+  "version": "0.1.0",
+  "sha": "c6c55ff",
+  "run_url": "https://github.com/songsolarphysics/sun-daily/actions/runs/51264399501",
+  "generated": "2026-12-23T06:24:53"
+ },
+ "download": {
+  "files": 166,
+  "bytes": 29635200
+ },
+ "timing_s": {
+  "fetch": 326,
+  "process": 23
+ }
+}
