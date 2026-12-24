@@ -1,0 +1,24 @@
+{
+  "source": "eui_hri",
+  "title": "AR Heating campaign, seen from 0.53 au",
+  "t_start": "2024-10-23T09:07:45",
+  "t_end": "2024-10-23T09:52:45",
+  "event": {
+    "type": "OBS",
+    "catalog": "Solar Orbiter Archive (SOAR)",
+    "id": "eui_hri:2024-10-23T08:55:02",
+    "start": "2024-10-23T08:55:02",
+    "end": "2024-10-23T09:54:52",
+    "peak": "2024-10-23T09:30:15",
+    "frames_in_archive": 360,
+    "native_cadence_s": 10.0,
+    "soop": "R_SMALL_HRES_MCAD_AR-Heating"
+  },
+  "params": {
+    "descriptor": "eui-hrieuv174-image",
+    "stride": 1
+  },
+  "reason": "drawn from 435 continuous HRI_EUV sequences in the archive",
+  "date": "2026-12-24",
+  "seed": 20261224
+}
