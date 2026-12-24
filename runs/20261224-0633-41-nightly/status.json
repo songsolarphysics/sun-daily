@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "date": "2026-12-24",
+ "seed": 20261224,
+ "started": "2026-12-24T06:27:06",
+ "source": "eui_hri",
+ "title": "AR Heating campaign, seen from 0.53 au",
+ "finished": "2026-12-24T06:33:20",
+ "attempts": [
+  {
+   "source": "eui_hri",
+   "result": "ok",
+   "title": "AR Heating campaign, seen from 0.53 au"
+  }
+ ]
+}

@@ -1,102 +1,108 @@
 {
- "id": "2026-12-23",
- "date": "2026-12-23",
- "title": "Coronal jet",
- "caption": "Coronal jet, reported from 17:00 to 17:09 UT on 2 April 2012. AIA 304 Å, 300″ field of view (218 Mm), one frame every 12 s. 33 minutes of the Sun in 14 seconds.",
- "source": "aia_closeup",
- "source_name": "SDO/AIA close-up",
- "instrument": "SDO/AIA",
- "label": "AIA 304 Å",
+ "id": "2026-12-24",
+ "date": "2026-12-24",
+ "title": "AR Heating campaign, seen from 0.53 au",
+ "caption": "High-cadence observation on 23 October 2024, with Solar Orbiter 0.53 au from the Sun. Observing plan: R_SMALL_HRES_MCAD_AR-Heating. HRI EUV 174 Å, 1000″ field of view (388 Mm), one frame every 10 s. 45 minutes of the Sun in 14 seconds.",
+ "source": "eui_hri",
+ "source_name": "Solar Orbiter EUI/HRI",
+ "instrument": "Solar Orbiter EUI/HRI_EUV",
+ "label": "HRI_EUV 174 Å",
  "event": {
-  "type": "CJ",
-  "catalog": "HEK / Solar Jet Hunter",
-  "id": "SOL2012-04-02T17:00:44L065C080",
-  "start": "2012-04-02T17:00:44",
-  "peak": "2012-04-02T17:04:56",
-  "end": "2012-04-02T17:09:08",
-  "goes_class": null,
-  "ar": null,
-  "hpc_x": 949.2,
-  "hpc_y": 180.3,
-  "hgs_lon": 88.511339,
-  "hgs_lat": 10.658672,
-  "description": null
+  "type": "OBS",
+  "catalog": "Solar Orbiter Archive (SOAR)",
+  "id": "eui_hri:2024-10-23T08:55:02",
+  "start": "2024-10-23T08:55:02",
+  "end": "2024-10-23T09:54:52",
+  "peak": "2024-10-23T09:30:15",
+  "frames_in_archive": 360,
+  "native_cadence_s": 10.0,
+  "soop": "R_SMALL_HRES_MCAD_AR-Heating"
  },
- "reason": "drawn from HEK coronal jets in a random window of the SDO era",
+ "reason": "drawn from 435 continuous HRI_EUV sequences in the archive",
  "obs": {
-  "observer": "SDO",
-  "dsun_au": 1.0,
-  "t_start": "2012-04-02T16:52:45",
-  "t_end": "2012-04-02T17:25:45",
-  "frames": 166,
-  "cadence_s": 12.0,
-  "span_min": 33.0,
+  "observer": "Solar Orbiter",
+  "dsun_au": 0.535,
+  "t_start": "2024-10-23T09:07:53",
+  "t_end": "2024-10-23T09:52:43",
+  "frames": 270,
+  "cadence_s": 10.0,
+  "span_min": 44.8,
   "fov_arcsec": [
-   300.1,
-   300.1
+   999.7,
+   1002.7
   ],
   "fov_mm": [
-   217.5,
-   217.5
+   387.6,
+   388.8
   ],
-  "km_per_px": 435.1,
+  "km_per_px": 381.5,
   "center_hpc": [
-   949.2,
-   180.3
+   -1295941.9,
+   -435.4
   ],
-  "roll_deg": 0.0
+  "roll_deg": 0.27
  },
  "clip": {
-  "file": "clips/2026-12-23.mp4",
-  "poster": "posters/2026-12-23.jpg",
-  "width": 1080,
+  "file": "clips/2026-12-24.mp4",
+  "poster": "posters/2026-12-24.jpg",
+  "width": 1076,
   "height": 1080,
-  "fps": 12,
-  "duration_s": 13.83,
-  "size_bytes": 10676812,
-  "speedup": 143,
+  "fps": 19,
+  "duration_s": 14.21,
+  "size_bytes": 4967036,
+  "speedup": 189,
   "scaling": {
    "stretch": "asinh",
-   "asinh_a": 0.08,
+   "asinh_a": 0.05,
    "flare_capped": false,
-   "vmin": 1.3789,
-   "vmax": 152.3709,
+   "vmin": 81.38,
+   "vmax": 7307.1641,
    "percentiles": [
     1.0,
-    99.95
+    99.9
    ],
-   "cmap": "sdoaia304"
+   "cmap": "solar orbiterhri_euv174"
   }
  },
  "links": {
-  "ads": "https://ui.adsabs.harvard.edu/search/q=full%3A%28%222012%20April%202%22%20OR%20%222%20April%202012%22%20OR%20%22SOL2012-04-02%22%29%20abs%3A%28flare%20OR%20eruption%20OR%20filament%20OR%20jet%29&sort=citation_count%20desc",
-  "solarmonitor": "https://solarmonitor.org/?date=20120402"
+  "soar": "https://soar.esac.esa.int/soar/"
  },
  "recipe": {
-  "ticket": "tickets/2026-12-23.json",
-  "command": "sundaily fetch 2026-12-23"
+  "ticket": "tickets/2026-12-24.json",
+  "command": "sundaily fetch 2026-12-24"
  },
  "qc": {
-  "frames": 166,
+  "frames": 270,
   "gaps": 0,
-  "longest_gap_s": 12.0,
-  "brightness_jump_median": 0.0008,
-  "brightness_jump_max": 0.003,
+  "longest_gap_s": 10.1,
+  "brightness_jump_median": 0.0004,
+  "brightness_jump_max": 0.02,
   "nan_fraction_max": 0.0
  },
- "notes": {},
+ "notes": {
+  "stabilisation": {
+   "frames": 270,
+   "rms_step_px": 1.189,
+   "total_drift_px": [
+    -10.5,
+    1.0
+   ],
+   "residual_rms_step_px": 0.052,
+   "rejected_steps": 0
+  }
+ },
  "pipeline": {
   "version": "0.1.0",
   "sha": "c6c55ff",
-  "run_url": "https://github.com/songsolarphysics/sun-daily/actions/runs/51264399501",
-  "generated": "2026-12-23T06:24:53"
+  "run_url": "https://github.com/songsolarphysics/sun-daily/actions/runs/51526523716",
+  "generated": "2026-12-24T06:33:20"
  },
  "download": {
-  "files": 166,
-  "bytes": 29635200
+  "files": 270,
+  "bytes": 1360146240
  },
  "timing_s": {
-  "fetch": 326,
-  "process": 23
+  "fetch": 281,
+  "process": 92
  }
 }

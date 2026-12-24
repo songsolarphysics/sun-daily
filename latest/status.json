@@ -1,16 +1,16 @@
 {
  "ok": true,
- "date": "2026-12-23",
- "seed": 20261223,
- "started": "2026-12-23T06:18:57",
- "source": "aia_closeup",
- "title": "Coronal jet",
- "finished": "2026-12-23T06:24:53",
+ "date": "2026-12-24",
+ "seed": 20261224,
+ "started": "2026-12-24T06:27:06",
+ "source": "eui_hri",
+ "title": "AR Heating campaign, seen from 0.53 au",
+ "finished": "2026-12-24T06:33:20",
  "attempts": [
   {
-   "source": "aia_closeup",
+   "source": "eui_hri",
    "result": "ok",
-   "title": "Coronal jet"
+   "title": "AR Heating campaign, seen from 0.53 au"
   }
  ]
 }
