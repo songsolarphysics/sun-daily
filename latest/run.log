@@ -1,9 +1,7 @@
-06:27:06 INFO    sun-daily 0.1.0  date 2026-12-24  seed 20261224  order ['eui_hri', 'aia_synoptic', 'aia_closeup']
-06:27:07 INFO    EUI index: 2026-11      0 files   0 sequences
-06:27:08 INFO    EUI index: 2026-12      0 files   0 sequences
-06:27:08 INFO    ticket: EUI/HRI 174 Å sequence, 10 s cadence | 2024-10-23T09:07:45 -> 2024-10-23T09:52:45 | {'descriptor': 'eui-hrieuv174-image', 'stride': 1}
-06:27:09 INFO    SOAR: 270 files, 1360 MB listed
-06:31:49 INFO    downloaded 270/270 files, 1360 MB in 280s
-06:33:05 INFO    de-jitter: {'frames': 270, 'rms_step_px': 1.189, 'total_drift_px': [-10.5, 1.0], 'residual_rms_step_px': 0.052, 'rejected_steps': 0}
-06:33:20 INFO    rendered 1076x1080, 270 frames at 19 fps = 14.2s, 5.0 MB
-06:33:20 INFO    done: High-cadence observation on 23 October 2024, with Solar Orbiter 0.53 au from the Sun. Observing plan: R_SMALL_HRES_MCAD_AR-Heating. HRI EUV 174 Å, 1000″ field of view (388 Mm), one frame every 10 s. 45 minutes of the Sun in 14 seconds.
+06:33:51 INFO    sun-daily 0.1.0  date 2026-12-25  seed 20261225  order ['aia_synoptic', 'aia_closeup', 'eui_hri']
+06:33:53 INFO    HEK draw 1: 2022-08-29 +60d  5 flares >= M5.0
+06:33:53 INFO    ticket: M8.7 flare in AR 13110, full disk | 2022-10-02T01:41:00 -> 2022-10-02T04:41:00 | {'wavelength': 193, 'cadence_s': 120, 'center_hpc': [0.0, 0.0]}
+06:34:07 INFO    downloaded 90/90 files, 104 MB in 14s
+06:34:10 INFO    exposure control: 25 short exposures, 0 long frames composited, 90 frames kept
+06:34:18 INFO    rendered 1080x1080, 90 frames at 8 fps = 11.2s, 1.6 MB
+06:34:18 INFO    done: M8.7 flare in active region 13110, peaking at 02:21 UT on 2 October 2022. AIA 193 Å, 2458″ field of view (1784 Mm), one frame every 120 s. 178 minutes of the Sun in 11 seconds.

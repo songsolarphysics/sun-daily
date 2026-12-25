@@ -1,16 +1,16 @@
 {
  "ok": true,
- "date": "2026-12-24",
- "seed": 20261224,
- "started": "2026-12-24T06:27:06",
- "source": "eui_hri",
- "title": "AR Heating campaign, seen from 0.53 au",
- "finished": "2026-12-24T06:33:20",
+ "date": "2026-12-25",
+ "seed": 20261225,
+ "started": "2026-12-25T06:33:51",
+ "source": "aia_synoptic",
+ "title": "M8.7 flare in AR 13110, full disk",
+ "finished": "2026-12-25T06:34:18",
  "attempts": [
   {
-   "source": "eui_hri",
+   "source": "aia_synoptic",
    "result": "ok",
-   "title": "AR Heating campaign, seen from 0.53 au"
+   "title": "M8.7 flare in AR 13110, full disk"
   }
  ]
 }

@@ -1,0 +1,7 @@
+06:33:51 INFO    sun-daily 0.1.0  date 2026-12-25  seed 20261225  order ['aia_synoptic', 'aia_closeup', 'eui_hri']
+06:33:53 INFO    HEK draw 1: 2022-08-29 +60d  5 flares >= M5.0
+06:33:53 INFO    ticket: M8.7 flare in AR 13110, full disk | 2022-10-02T01:41:00 -> 2022-10-02T04:41:00 | {'wavelength': 193, 'cadence_s': 120, 'center_hpc': [0.0, 0.0]}
+06:34:07 INFO    downloaded 90/90 files, 104 MB in 14s
+06:34:10 INFO    exposure control: 25 short exposures, 0 long frames composited, 90 frames kept
+06:34:18 INFO    rendered 1080x1080, 90 frames at 8 fps = 11.2s, 1.6 MB
+06:34:18 INFO    done: M8.7 flare in active region 13110, peaking at 02:21 UT on 2 October 2022. AIA 193 Å, 2458″ field of view (1784 Mm), one frame every 120 s. 178 minutes of the Sun in 11 seconds.

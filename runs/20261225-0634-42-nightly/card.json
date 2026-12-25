@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-25",
+ "date": "2026-12-25",
+ "title": "M8.7 flare in AR 13110, full disk",
+ "caption": "M8.7 flare in active region 13110, peaking at 02:21 UT on 2 October 2022. AIA 193 Å, 2458″ field of view (1784 Mm), one frame every 120 s. 178 minutes of the Sun in 11 seconds.",
+ "source": "aia_synoptic",
+ "source_name": "SDO/AIA full disk",
+ "instrument": "SDO/AIA",
+ "label": "AIA 193 Å",
+ "event": {
+  "type": "FL",
+  "catalog": "HEK / SSW Latest Events",
+  "id": "SOL2022-10-02T02:08:00L162C073",
+  "start": "2022-10-02T02:08:00",
+  "peak": "2022-10-02T02:21:00",
+  "end": "2022-10-02T02:26:00",
+  "goes_class": "M8.7",
+  "ar": 13110,
+  "hpc_x": 578.6,
+  "hpc_y": 196.1,
+  "hgs_lon": 39.0,
+  "hgs_lat": 17.0,
+  "description": null
+ },
+ "reason": "drawn from HEK flares >= M5.0 in a random 60-day window",
+ "obs": {
+  "observer": "SDO",
+  "dsun_au": 1.001,
+  "t_start": "2022-10-02T01:42:05",
+  "t_end": "2022-10-02T04:40:05",
+  "frames": 90,
+  "cadence_s": 120.0,
+  "span_min": 178.0,
+  "fov_arcsec": [
+   2457.6,
+   2457.6
+  ],
+  "fov_mm": [
+   1784.4,
+   1784.4
+  ],
+  "km_per_px": 1742.6,
+  "center_hpc": [
+   0.0,
+   0.0
+  ],
+  "roll_deg": 0.0
+ },
+ "clip": {
+  "file": "clips/2026-12-25.mp4",
+  "poster": "posters/2026-12-25.jpg",
+  "width": 1080,
+  "height": 1080,
+  "fps": 8,
+  "duration_s": 11.25,
+  "size_bytes": 1595972,
+  "speedup": 949,
+  "scaling": {
+   "stretch": "asinh",
+   "asinh_a": 0.02,
+   "flare_capped": false,
+   "vmin": -0.25,
+   "vmax": 2610.5422,
+   "percentiles": [
+    0.5,
+    99.95
+   ],
+   "cmap": "sdoaia193"
+  }
+ },
+ "links": {
+  "ads": "https://ui.adsabs.harvard.edu/search/q=full%3A%28%222022%20October%202%22%20OR%20%222%20October%202022%22%20OR%20%22SOL2022-10-02%22%29%20abs%3A%28flare%20OR%20eruption%20OR%20filament%20OR%20jet%29&sort=citation_count%20desc",
+  "solarmonitor": "https://solarmonitor.org/?date=20221002"
+ },
+ "recipe": {
+  "ticket": "tickets/2026-12-25.json",
+  "command": "sundaily fetch 2026-12-25"
+ },
+ "qc": {
+  "frames": 90,
+  "gaps": 0,
+  "longest_gap_s": 121.3,
+  "brightness_jump_median": 0.0004,
+  "brightness_jump_max": 0.023,
+  "nan_fraction_max": 0.0
+ },
+ "notes": {
+  "exposures": {
+   "frames_read": 90,
+   "short_exposures": 25,
+   "long_frames_composited": 0
+  }
+ },
+ "pipeline": {
+  "version": "0.1.0",
+  "sha": "c6c55ff",
+  "run_url": "https://github.com/songsolarphysics/sun-daily/actions/runs/51740275789",
+  "generated": "2026-12-25T06:34:18"
+ },
+ "download": {
+  "files": 90,
+  "bytes": 104345280
+ },
+ "timing_s": {
+  "fetch": 14,
+  "process": 11
+ }
+}
