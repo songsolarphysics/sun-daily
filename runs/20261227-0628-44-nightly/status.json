@@ -1,0 +1,26 @@
+{
+ "ok": true,
+ "date": "2026-12-27",
+ "seed": 20261227,
+ "started": "2026-12-27T06:06:23",
+ "source": "eui_hri",
+ "title": "Major Flare campaign, seen from 0.44 au",
+ "finished": "2026-12-27T06:28:18",
+ "attempts": [
+  {
+   "source": "aia_synoptic",
+   "result": "no ticket",
+   "why": "no flares >= M5.0 found in HEK after 12 draws"
+  },
+  {
+   "source": "aia_closeup",
+   "result": "no ticket",
+   "why": "no events to draw from"
+  },
+  {
+   "source": "eui_hri",
+   "result": "ok",
+   "title": "Major Flare campaign, seen from 0.44 au"
+  }
+ ]
+}

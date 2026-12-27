@@ -1,7 +1,188 @@
-06:19:07 INFO    sun-daily 0.1.0  date 2026-12-26  seed 20261226  order ['aia_synoptic', 'aia_closeup', 'eui_hri']
-06:19:09 INFO    HEK draw 1: 2023-08-05 +60d  5 flares >= M5.0
-06:19:09 INFO    ticket: X1.5 flare in AR 13386, full disk | 2023-08-07T20:06:00 -> 2023-08-07T23:06:00 | {'wavelength': 193, 'cadence_s': 120, 'center_hpc': [0.0, 0.0]}
-06:19:19 INFO    downloaded 91/91 files, 97 MB in 10s
-06:19:21 INFO    exposure control: 28 short exposures, 0 long frames composited, 90 frames kept
-06:19:28 INFO    rendered 1080x1080, 90 frames at 8 fps = 11.2s, 2.7 MB
-06:19:28 INFO    done: X1.5 flare in active region 13386, peaking at 20:46 UT on 7 August 2023. AIA 193 Å, 2458″ field of view (1807 Mm), one frame every 120 s. 180 minutes of the Sun in 11 seconds.
+06:06:23 INFO    sun-daily 0.1.0  date 2026-12-27  seed 20261227  order ['aia_synoptic', 'aia_closeup', 'eui_hri']
+06:06:24 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:06:28 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:06:36 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:06:48 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:06:49 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:06:53 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:07:01 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:07:13 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:07:14 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:07:18 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:07:26 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:07:38 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:07:39 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:07:43 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:07:51 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:08:03 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:08:04 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:08:08 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:08:16 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:08:29 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:08:29 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:08:33 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:08:41 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:08:54 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:08:54 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:08:58 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:09:07 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:09:19 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:09:19 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:09:24 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:09:32 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:09:44 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:09:44 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:09:49 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:09:57 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:10:09 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:10:10 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:10:14 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:10:22 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:10:34 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:10:35 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:10:39 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:10:47 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:10:59 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:11:00 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:11:04 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:11:12 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:11:24 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:11:24 WARNING aia_synoptic: nothing to propose: no flares >= M5.0 found in HEK after 12 draws
+06:11:24 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:11:29 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:11:37 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:11:49 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:11:49 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:11:54 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:12:02 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:12:14 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:12:14 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:12:19 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:12:27 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:12:39 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:12:39 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:12:44 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:12:52 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:13:04 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:13:04 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:13:08 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:13:17 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:13:29 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:13:29 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:13:33 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:13:42 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:13:54 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:13:54 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:13:58 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:14:07 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:14:19 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:14:19 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:14:23 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:14:32 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:14:44 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:14:44 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:14:48 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:14:57 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:15:09 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:15:09 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:15:13 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:15:22 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:15:34 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:15:34 WARNING no FE events found in HEK after 10 draws
+06:15:34 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:15:38 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:15:47 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:15:59 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:15:59 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:16:03 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:16:12 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:16:24 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:16:24 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:16:29 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:16:37 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:16:49 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:16:50 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:16:54 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:17:02 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:17:14 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:17:15 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:17:19 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:17:27 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:17:40 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:17:40 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:17:44 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:17:52 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:18:05 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:18:05 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:18:09 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:18:18 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:18:30 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:18:30 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:18:34 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:18:43 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:18:55 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:18:55 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:18:59 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:19:08 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:19:20 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:19:20 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:19:24 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:19:33 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:19:45 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:19:45 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:19:49 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:19:58 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:20:10 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:20:10 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:20:15 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:20:23 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:20:35 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:20:35 WARNING no flares >= M1.0 found in HEK after 12 draws
+06:20:35 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:20:40 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:20:48 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:21:00 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:21:00 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:21:05 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:21:13 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:21:25 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:21:26 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:21:30 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:21:38 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:21:50 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:21:51 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:21:55 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:22:03 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:22:15 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:22:16 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:22:20 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:22:28 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:22:41 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:22:41 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:22:45 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:22:53 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:23:06 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:23:06 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:23:10 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:23:18 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:23:31 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:23:31 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:23:35 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:23:43 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:23:56 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:23:56 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:24:00 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:24:08 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:24:21 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:24:21 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
+06:24:25 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
+06:24:34 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
+06:24:46 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+06:24:46 WARNING no CJ events found in HEK after 10 draws
+06:24:46 WARNING aia_closeup: nothing to propose: no events to draw from
+06:24:46 INFO    ticket: EUI/HRI 174 Å sequence, 16 s cadence | 2024-03-19T21:37:14 -> 2024-03-19T22:22:14 | {'descriptor': 'eui-hrieuv174-image', 'stride': 1}
+06:24:47 INFO    SOAR: 169 files, 875 MB listed
+06:27:16 INFO    downloaded 169/169 files, 875 MB in 149s
+06:28:07 INFO    de-jitter: {'frames': 169, 'rms_step_px': 1.713, 'total_drift_px': [-11.6, 2.6], 'residual_rms_step_px': 0.042, 'rejected_steps': 0}
+06:28:18 INFO    rendered 1076x1080, 169 frames at 12 fps = 14.1s, 3.5 MB
+06:28:18 INFO    done: High-cadence observation on 19 March 2024, with Solar Orbiter 0.44 au from the Sun. Observing plan: L_BOTH_HRES_HCAD_Major-Flare. HRI EUV 174 Å, 1000″ field of view (316 Mm), one frame every 16 s. 45 minutes of the Sun in 14 seconds.

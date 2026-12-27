@@ -1,32 +1,24 @@
 {
-  "source": "aia_synoptic",
-  "title": "X1.5 flare in AR 13386, full disk",
-  "t_start": "2023-08-07T20:06:00",
-  "t_end": "2023-08-07T23:06:00",
+  "source": "eui_hri",
+  "title": "Major Flare campaign, seen from 0.44 au",
+  "t_start": "2024-03-19T21:37:14",
+  "t_end": "2024-03-19T22:22:14",
   "event": {
-    "type": "FL",
-    "catalog": "HEK / SSW Latest Events",
-    "id": "SOL2023-08-07T20:30:00L083C078",
-    "start": "2023-08-07T20:30:00",
-    "peak": "2023-08-07T20:46:00",
-    "end": "2023-08-07T21:04:19",
-    "goes_class": "X1.5",
-    "ar": 13386,
-    "hpc_x": 924.6,
-    "hpc_y": 192.0,
-    "hgs_lon": 88.0,
-    "hgs_lat": 12.0,
-    "description": null
+    "type": "OBS",
+    "catalog": "Solar Orbiter Archive (SOAR)",
+    "id": "eui_hri:2024-03-19T20:00:02",
+    "start": "2024-03-19T20:00:02",
+    "end": "2024-03-19T23:59:46",
+    "peak": "2024-03-19T21:59:44",
+    "frames_in_archive": 900,
+    "native_cadence_s": 16.0,
+    "soop": "L_BOTH_HRES_HCAD_Major-Flare"
   },
   "params": {
-    "wavelength": 193,
-    "cadence_s": 120,
-    "center_hpc": [
-      0.0,
-      0.0
-    ]
+    "descriptor": "eui-hrieuv174-image",
+    "stride": 1
   },
-  "reason": "drawn from HEK flares >= M5.0 in a random 60-day window",
-  "date": "2026-12-26",
-  "seed": 20261226
+  "reason": "drawn from 435 continuous HRI_EUV sequences in the archive",
+  "date": "2026-12-27",
+  "seed": 20261227
 }

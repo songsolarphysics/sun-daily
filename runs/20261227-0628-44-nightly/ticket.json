@@ -1,0 +1,24 @@
+{
+  "source": "eui_hri",
+  "title": "Major Flare campaign, seen from 0.44 au",
+  "t_start": "2024-03-19T21:37:14",
+  "t_end": "2024-03-19T22:22:14",
+  "event": {
+    "type": "OBS",
+    "catalog": "Solar Orbiter Archive (SOAR)",
+    "id": "eui_hri:2024-03-19T20:00:02",
+    "start": "2024-03-19T20:00:02",
+    "end": "2024-03-19T23:59:46",
+    "peak": "2024-03-19T21:59:44",
+    "frames_in_archive": 900,
+    "native_cadence_s": 16.0,
+    "soop": "L_BOTH_HRES_HCAD_Major-Flare"
+  },
+  "params": {
+    "descriptor": "eui-hrieuv174-image",
+    "stride": 1
+  },
+  "reason": "drawn from 435 continuous HRI_EUV sequences in the archive",
+  "date": "2026-12-27",
+  "seed": 20261227
+}
