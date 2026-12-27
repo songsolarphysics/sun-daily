@@ -1,5 +1,114 @@
 [
  {
+  "id": "2026-12-27",
+  "date": "2026-12-27",
+  "title": "Major Flare campaign, seen from 0.44 au",
+  "caption": "High-cadence observation on 19 March 2024, with Solar Orbiter 0.44 au from the Sun. Observing plan: L_BOTH_HRES_HCAD_Major-Flare. HRI EUV 174 Å, 1000″ field of view (316 Mm), one frame every 16 s. 45 minutes of the Sun in 14 seconds.",
+  "source": "eui_hri",
+  "source_name": "Solar Orbiter EUI/HRI",
+  "instrument": "Solar Orbiter EUI/HRI_EUV",
+  "label": "HRI_EUV 174 Å",
+  "event": {
+   "type": "OBS",
+   "catalog": "Solar Orbiter Archive (SOAR)",
+   "id": "eui_hri:2024-03-19T20:00:02",
+   "start": "2024-03-19T20:00:02",
+   "end": "2024-03-19T23:59:46",
+   "peak": "2024-03-19T21:59:44",
+   "frames_in_archive": 900,
+   "native_cadence_s": 16.0,
+   "soop": "L_BOTH_HRES_HCAD_Major-Flare"
+  },
+  "reason": "drawn from 435 continuous HRI_EUV sequences in the archive",
+  "obs": {
+   "observer": "Solar Orbiter",
+   "dsun_au": 0.436,
+   "t_start": "2024-03-19T21:37:23",
+   "t_end": "2024-03-19T22:22:11",
+   "frames": 169,
+   "cadence_s": 16.0,
+   "span_min": 44.8,
+   "fov_arcsec": [
+    999.7,
+    1002.7
+   ],
+   "fov_mm": [
+    315.9,
+    316.8
+   ],
+   "km_per_px": 310.9,
+   "center_hpc": [
+    -1708.3,
+    -131.6
+   ],
+   "roll_deg": -2.8
+  },
+  "clip": {
+   "file": "clips/2026-12-27.mp4",
+   "poster": "posters/2026-12-27.jpg",
+   "width": 1076,
+   "height": 1080,
+   "fps": 12,
+   "duration_s": 14.08,
+   "size_bytes": 3515252,
+   "speedup": 191,
+   "scaling": {
+    "stretch": "asinh",
+    "asinh_a": 0.05,
+    "flare_capped": false,
+    "vmin": 124.8,
+    "vmax": 13418.0733,
+    "percentiles": [
+     1.0,
+     99.9
+    ],
+    "cmap": "solar orbiterhri_euv174"
+   },
+   "archived": false
+  },
+  "links": {
+   "soar": "https://soar.esac.esa.int/soar/"
+  },
+  "recipe": {
+   "ticket": "tickets/2026-12-27.json",
+   "command": "sundaily fetch 2026-12-27"
+  },
+  "qc": {
+   "frames": 169,
+   "gaps": 0,
+   "longest_gap_s": 16.2,
+   "brightness_jump_median": 0.0009,
+   "brightness_jump_max": 0.004,
+   "nan_fraction_max": 0.0
+  },
+  "notes": {
+   "stabilisation": {
+    "frames": 169,
+    "rms_step_px": 1.713,
+    "total_drift_px": [
+     -11.6,
+     2.6
+    ],
+    "residual_rms_step_px": 0.042,
+    "rejected_steps": 0
+   }
+  },
+  "pipeline": {
+   "version": "0.1.0",
+   "sha": "c6c55ff",
+   "run_url": "https://github.com/songsolarphysics/sun-daily/actions/runs/52066559511",
+   "generated": "2026-12-27T06:28:18"
+  },
+  "download": {
+   "files": 169,
+   "bytes": 874897920
+  },
+  "timing_s": {
+   "fetch": 150,
+   "process": 61
+  }
+ },
+ {
   "id": "2026-12-26",
   "date": "2026-12-26",
   "title": "X1.5 flare in AR 13386, full disk",
