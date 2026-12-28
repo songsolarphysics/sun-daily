@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "date": "2026-12-28",
+ "seed": 20261228,
+ "started": "2026-12-28T07:02:22",
+ "source": "eui_hri",
+ "title": "Fast Wind campaign, seen from 0.29 au",
+ "finished": "2026-12-28T07:23:47",
+ "attempts": [
+  {
+   "source": "aia_closeup",
+   "result": "no ticket",
+   "why": "no events to draw from"
+  },
+  {
+   "source": "eui_hri",
+   "result": "ok",
+   "title": "Fast Wind campaign, seen from 0.29 au"
+  }
+ ]
+}
