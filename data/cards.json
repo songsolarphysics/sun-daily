@@ -1,5 +1,114 @@
 [
  {
+  "id": "2026-12-28",
+  "date": "2026-12-28",
+  "title": "Fast Wind campaign, seen from 0.29 au",
+  "caption": "High-cadence observation on 8 October 2023, with Solar Orbiter 0.29 au from the Sun. Observing plan: L_SMALL_HRES_HCAD_Fast-Wind. HRI EUV 174 Å, 997″ field of view (213 Mm), one frame every 10 s. 45 minutes of the Sun in 14 seconds.",
+  "source": "eui_hri",
+  "source_name": "Solar Orbiter EUI/HRI",
+  "instrument": "Solar Orbiter EUI/HRI_EUV",
+  "label": "HRI_EUV 174 Å",
+  "event": {
+   "type": "OBS",
+   "catalog": "Solar Orbiter Archive (SOAR)",
+   "id": "eui_hri:2023-10-08T15:45:00",
+   "start": "2023-10-08T15:45:00",
+   "end": "2023-10-08T16:44:50",
+   "peak": "2023-10-08T16:10:46",
+   "frames_in_archive": 360,
+   "native_cadence_s": 10.0,
+   "soop": "L_SMALL_HRES_HCAD_Fast-Wind"
+  },
+  "reason": "drawn from 435 continuous HRI_EUV sequences in the archive",
+  "obs": {
+   "observer": "Solar Orbiter",
+   "dsun_au": 0.294,
+   "t_start": "2023-10-08T15:48:22",
+   "t_end": "2023-10-08T16:33:12",
+   "frames": 270,
+   "cadence_s": 10.0,
+   "span_min": 44.8,
+   "fov_arcsec": [
+    996.8,
+    997.8
+   ],
+   "fov_mm": [
+    212.7,
+    212.9
+   ],
+   "km_per_px": 210.0,
+   "center_hpc": [
+    -378.6,
+    59.6
+   ],
+   "roll_deg": 7.59
+  },
+  "clip": {
+   "file": "clips/2026-12-28.mp4",
+   "poster": "posters/2026-12-28.jpg",
+   "width": 1078,
+   "height": 1080,
+   "fps": 19,
+   "duration_s": 14.21,
+   "size_bytes": 3329824,
+   "speedup": 189,
+   "scaling": {
+    "stretch": "asinh",
+    "asinh_a": 0.05,
+    "flare_capped": false,
+    "vmin": 306.7893,
+    "vmax": 10490.3658,
+    "percentiles": [
+     1.0,
+     99.9
+    ],
+    "cmap": "solar orbiterhri_euv174"
+   },
+   "archived": false
+  },
+  "links": {
+   "soar": "https://soar.esac.esa.int/soar/"
+  },
+  "recipe": {
+   "ticket": "tickets/2026-12-28.json",
+   "command": "sundaily fetch 2026-12-28"
+  },
+  "qc": {
+   "frames": 270,
+   "gaps": 0,
+   "longest_gap_s": 10.3,
+   "brightness_jump_median": 0.0005,
+   "brightness_jump_max": 0.003,
+   "nan_fraction_max": 0.0
+  },
+  "notes": {
+   "stabilisation": {
+    "frames": 270,
+    "rms_step_px": 1.024,
+    "total_drift_px": [
+     -16.0,
+     -13.4
+    ],
+    "residual_rms_step_px": 0.192,
+    "rejected_steps": 0
+   }
+  },
+  "pipeline": {
+   "version": "0.1.0",
+   "sha": "c6c55ff",
+   "run_url": "https://github.com/songsolarphysics/sun-daily/actions/runs/52244218257",
+   "generated": "2026-12-28T07:23:47"
+  },
+  "download": {
+   "files": 270,
+   "bytes": 1457421120
+  },
+  "timing_s": {
+   "fetch": 360,
+   "process": 120
+  }
+ },
+ {
   "id": "2026-12-27",
   "date": "2026-12-27",
   "title": "Major Flare campaign, seen from 0.44 au",
