@@ -1,0 +1,26 @@
+{
+ "ok": true,
+ "date": "2026-12-29",
+ "seed": 20261229,
+ "started": "2026-12-29T07:28:06",
+ "source": "eui_hri",
+ "title": "none campaign, seen from 0.53 au",
+ "finished": "2026-12-29T07:43:33",
+ "attempts": [
+  {
+   "source": "aia_closeup",
+   "result": "no ticket",
+   "why": "no events to draw from"
+  },
+  {
+   "source": "aia_synoptic",
+   "result": "no ticket",
+   "why": "no flares >= M5.0 found in HEK after 12 draws"
+  },
+  {
+   "source": "eui_hri",
+   "result": "ok",
+   "title": "none campaign, seen from 0.53 au"
+  }
+ ]
+}

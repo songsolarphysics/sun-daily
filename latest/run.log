@@ -1,139 +1,144 @@
-07:02:22 INFO    sun-daily 0.1.0  date 2026-12-28  seed 20261228  order ['aia_closeup', 'eui_hri', 'aia_synoptic']
-07:02:22 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
-07:02:26 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
-07:02:35 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
-07:02:47 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-07:02:47 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
-07:02:52 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
-07:03:00 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
-07:03:12 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-07:03:13 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
-07:03:17 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
-07:03:25 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
-07:03:37 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-07:03:38 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
-07:03:42 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
-07:03:50 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
-07:04:03 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-07:04:03 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
-07:04:07 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
-07:04:15 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
-07:04:28 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-07:04:28 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
-07:04:32 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
-07:04:40 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
-07:04:53 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-07:04:53 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
-07:04:57 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
-07:05:05 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
-07:05:18 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-07:05:18 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
-07:05:22 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
-07:05:31 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
-07:05:43 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-07:05:43 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
-07:05:48 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
-07:05:56 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
-07:06:08 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-07:06:09 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
-07:06:13 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
-07:06:21 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
-07:06:34 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-07:06:34 WARNING no FE events found in HEK after 10 draws
-07:06:34 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
-07:06:38 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
-07:06:46 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
-07:06:59 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-07:06:59 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
-07:07:03 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
-07:07:12 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
-07:07:24 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-07:07:24 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
-07:07:29 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
-07:07:37 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
-07:07:49 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-07:07:49 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
-07:07:54 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
-07:08:02 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
-07:08:14 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-07:08:14 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
-07:08:18 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
-07:08:27 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
-07:08:39 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-07:08:39 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
-07:08:43 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
-07:08:52 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
-07:09:04 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-07:09:04 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
-07:09:09 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
-07:09:17 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
-07:09:29 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-07:09:29 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
-07:09:34 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
-07:09:42 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
-07:09:55 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-07:09:55 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
-07:09:59 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
-07:10:07 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
-07:10:20 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-07:10:20 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
-07:10:24 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
-07:10:33 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
-07:10:45 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-07:10:45 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
-07:10:49 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
-07:10:58 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
-07:11:10 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-07:11:10 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
-07:11:14 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
-07:11:22 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
-07:11:35 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-07:11:35 WARNING no flares >= M1.0 found in HEK after 12 draws
-07:11:35 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
-07:11:39 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
-07:11:47 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
-07:12:00 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-07:12:00 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
-07:12:04 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
-07:12:13 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
-07:12:25 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-07:12:25 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
-07:12:29 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
-07:12:38 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
-07:12:50 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-07:12:50 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
-07:12:54 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
-07:13:03 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
-07:13:15 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-07:13:15 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
-07:13:19 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
-07:13:28 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
-07:13:40 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-07:13:40 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
-07:13:45 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
-07:13:53 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
-07:14:06 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-07:14:06 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
-07:14:10 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
-07:14:19 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
-07:14:31 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-07:14:31 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
-07:14:35 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
-07:14:44 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
-07:14:56 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-07:14:56 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
-07:15:01 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
-07:15:09 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
-07:15:21 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-07:15:22 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 1/3 in 4s
-07:15:26 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 2/3 in 8s
-07:15:34 WARNING GET https://www.lmsal.com/hek/her failed (ConnectionError); retry 3/3 in 12s
-07:15:46 WARNING HEK query failed (GET https://www.lmsal.com/hek/her failed after 4 tries: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-07:15:46 WARNING no CJ events found in HEK after 10 draws
-07:15:46 WARNING aia_closeup: nothing to propose: no events to draw from
-07:15:46 INFO    ticket: EUI/HRI 174 Å sequence, 10 s cadence | 2023-10-08T15:48:16 -> 2023-10-08T16:33:16 | {'descriptor': 'eui-hrieuvopn-image', 'stride': 1}
-07:15:48 INFO    SOAR: 270 files, 1457 MB listed
-07:21:47 INFO    downloaded 270/270 files, 1457 MB in 359s
-07:23:27 INFO    de-jitter: {'frames': 270, 'rms_step_px': 1.024, 'total_drift_px': [-16.0, -13.4], 'residual_rms_step_px': 0.192, 'rejected_steps': 0}
-07:23:47 INFO    rendered 1078x1080, 270 frames at 19 fps = 14.2s, 3.3 MB
-07:23:47 INFO    done: High-cadence observation on 8 October 2023, with Solar Orbiter 0.29 au from the Sun. Observing plan: L_SMALL_HRES_HCAD_Fast-Wind. HRI EUV 174 Å, 997″ field of view (213 Mm), one frame every 10 s. 45 minutes of the Sun in 14 seconds.
+07:28:06 INFO    sun-daily 0.1.0  date 2026-12-29  seed 20261229  order ['aia_closeup', 'aia_synoptic', 'eui_hri']
+07:28:07 INFO    HEK returned no fl events; asking again (1/2)
+07:28:10 INFO    HEK returned no fl events; asking again (2/2)
+07:28:19 INFO    HEK draw 1: 2021-04-12 +30d  0 flares >= M1.0
+07:28:19 INFO    HEK returned no fl events; asking again (1/2)
+07:28:22 INFO    HEK returned no fl events; asking again (2/2)
+07:28:31 INFO    HEK draw 2: 2013-07-13 +30d  0 flares >= M1.0
+07:28:31 INFO    HEK returned no fl events; asking again (1/2)
+07:28:34 INFO    HEK returned no fl events; asking again (2/2)
+07:28:43 INFO    HEK draw 3: 2025-02-28 +30d  0 flares >= M1.0
+07:28:43 INFO    HEK returned no fl events; asking again (1/2)
+07:28:46 INFO    HEK returned no fl events; asking again (2/2)
+07:28:55 INFO    HEK draw 4: 2019-09-13 +30d  0 flares >= M1.0
+07:28:55 INFO    HEK returned no fl events; asking again (1/2)
+07:28:58 INFO    HEK returned no fl events; asking again (2/2)
+07:29:07 INFO    HEK draw 5: 2012-06-02 +30d  0 flares >= M1.0
+07:29:07 INFO    HEK returned no fl events; asking again (1/2)
+07:29:10 INFO    HEK returned no fl events; asking again (2/2)
+07:29:19 INFO    HEK draw 6: 2022-01-28 +30d  0 flares >= M1.0
+07:29:19 INFO    HEK returned no fl events; asking again (1/2)
+07:29:23 INFO    HEK returned no fl events; asking again (2/2)
+07:29:31 INFO    HEK draw 7: 2019-01-12 +30d  0 flares >= M1.0
+07:29:31 INFO    HEK returned no fl events; asking again (1/2)
+07:29:35 INFO    HEK returned no fl events; asking again (2/2)
+07:29:43 INFO    HEK draw 8: 2013-05-05 +30d  0 flares >= M1.0
+07:29:43 INFO    HEK returned no fl events; asking again (1/2)
+07:29:46 INFO    HEK returned no fl events; asking again (2/2)
+07:29:55 INFO    HEK draw 9: 2011-04-20 +30d  0 flares >= M1.0
+07:29:55 INFO    HEK returned no fl events; asking again (1/2)
+07:29:58 INFO    HEK returned no fl events; asking again (2/2)
+07:30:07 INFO    HEK draw 10: 2011-09-01 +30d  0 flares >= M1.0
+07:30:07 INFO    HEK returned no fl events; asking again (1/2)
+07:30:10 INFO    HEK returned no fl events; asking again (2/2)
+07:30:19 INFO    HEK draw 11: 2020-06-19 +30d  0 flares >= M1.0
+07:30:19 INFO    HEK returned no fl events; asking again (1/2)
+07:30:22 INFO    HEK returned no fl events; asking again (2/2)
+07:30:31 INFO    HEK draw 12: 2023-06-01 +30d  0 flares >= M1.0
+07:30:31 WARNING no flares >= M1.0 found in HEK after 12 draws
+07:30:31 INFO    HEK returned no FE events; asking again (1/2)
+07:30:34 INFO    HEK returned no FE events; asking again (2/2)
+07:30:43 INFO    HEK draw 1: 2017-12-15 +60d  0 FE events
+07:30:43 INFO    HEK returned no FE events; asking again (1/2)
+07:30:46 INFO    HEK returned no FE events; asking again (2/2)
+07:30:55 INFO    HEK draw 2: 2013-05-14 +60d  0 FE events
+07:30:55 INFO    HEK returned no FE events; asking again (1/2)
+07:30:58 INFO    HEK returned no FE events; asking again (2/2)
+07:31:12 INFO    HEK draw 3: 2016-08-03 +60d  0 FE events
+07:31:12 INFO    HEK returned no FE events; asking again (1/2)
+07:31:15 INFO    HEK returned no FE events; asking again (2/2)
+07:31:24 INFO    HEK draw 4: 2017-04-29 +60d  0 FE events
+07:31:24 INFO    HEK returned no FE events; asking again (1/2)
+07:31:27 INFO    HEK returned no FE events; asking again (2/2)
+07:31:36 INFO    HEK draw 5: 2019-03-25 +60d  0 FE events
+07:31:36 INFO    HEK returned no FE events; asking again (1/2)
+07:31:39 INFO    HEK returned no FE events; asking again (2/2)
+07:31:48 INFO    HEK draw 6: 2011-11-14 +60d  0 FE events
+07:31:48 INFO    HEK returned no FE events; asking again (1/2)
+07:31:51 INFO    HEK returned no FE events; asking again (2/2)
+07:32:00 INFO    HEK draw 7: 2011-08-21 +60d  0 FE events
+07:32:00 INFO    HEK returned no FE events; asking again (1/2)
+07:32:03 INFO    HEK returned no FE events; asking again (2/2)
+07:32:11 INFO    HEK draw 8: 2020-05-09 +60d  0 FE events
+07:32:12 INFO    HEK returned no FE events; asking again (1/2)
+07:32:15 INFO    HEK returned no FE events; asking again (2/2)
+07:32:23 INFO    HEK draw 9: 2016-11-01 +60d  0 FE events
+07:32:24 INFO    HEK returned no FE events; asking again (1/2)
+07:32:27 INFO    HEK returned no FE events; asking again (2/2)
+07:32:35 INFO    HEK draw 10: 2017-08-30 +60d  0 FE events
+07:32:35 WARNING no FE events found in HEK after 10 draws
+07:32:36 INFO    HEK returned no CJ events; asking again (1/2)
+07:32:39 INFO    HEK returned no CJ events; asking again (2/2)
+07:32:47 INFO    HEK draw 1: 2019-06-30 +60d  0 CJ events
+07:32:48 INFO    HEK returned no CJ events; asking again (1/2)
+07:32:51 INFO    HEK returned no CJ events; asking again (2/2)
+07:32:59 INFO    HEK draw 2: 2011-08-23 +60d  0 CJ events
+07:33:00 INFO    HEK returned no CJ events; asking again (1/2)
+07:33:03 INFO    HEK returned no CJ events; asking again (2/2)
+07:33:12 INFO    HEK draw 3: 2013-09-19 +60d  0 CJ events
+07:33:12 INFO    HEK returned no CJ events; asking again (1/2)
+07:33:15 INFO    HEK returned no CJ events; asking again (2/2)
+07:33:23 INFO    HEK draw 4: 2022-03-30 +60d  0 CJ events
+07:33:24 INFO    HEK returned no CJ events; asking again (1/2)
+07:33:27 INFO    HEK returned no CJ events; asking again (2/2)
+07:33:36 INFO    HEK draw 5: 2023-07-08 +60d  0 CJ events
+07:33:36 INFO    HEK returned no CJ events; asking again (1/2)
+07:33:39 INFO    HEK returned no CJ events; asking again (2/2)
+07:33:48 INFO    HEK draw 6: 2012-03-20 +60d  0 CJ events
+07:33:48 INFO    HEK returned no CJ events; asking again (1/2)
+07:33:51 INFO    HEK returned no CJ events; asking again (2/2)
+07:34:00 INFO    HEK draw 7: 2019-03-03 +60d  0 CJ events
+07:34:00 INFO    HEK returned no CJ events; asking again (1/2)
+07:34:03 INFO    HEK returned no CJ events; asking again (2/2)
+07:34:11 INFO    HEK draw 8: 2016-08-30 +60d  0 CJ events
+07:34:12 INFO    HEK returned no CJ events; asking again (1/2)
+07:34:15 INFO    HEK returned no CJ events; asking again (2/2)
+07:34:24 INFO    HEK draw 9: 2016-01-27 +60d  0 CJ events
+07:34:24 INFO    HEK returned no CJ events; asking again (1/2)
+07:34:27 INFO    HEK returned no CJ events; asking again (2/2)
+07:34:36 INFO    HEK draw 10: 2019-12-31 +60d  0 CJ events
+07:34:36 WARNING no CJ events found in HEK after 10 draws
+07:34:36 WARNING aia_closeup: nothing to propose: no events to draw from
+07:34:36 INFO    HEK returned no fl events; asking again (1/2)
+07:34:39 INFO    HEK returned no fl events; asking again (2/2)
+07:34:48 INFO    HEK draw 1: 2024-05-10 +60d  0 flares >= M5.0
+07:34:48 INFO    HEK returned no fl events; asking again (1/2)
+07:34:51 INFO    HEK returned no fl events; asking again (2/2)
+07:35:00 INFO    HEK draw 2: 2024-07-05 +60d  0 flares >= M5.0
+07:35:00 INFO    HEK returned no fl events; asking again (1/2)
+07:35:03 INFO    HEK returned no fl events; asking again (2/2)
+07:35:12 INFO    HEK draw 3: 2023-05-05 +60d  0 flares >= M5.0
+07:35:12 INFO    HEK returned no fl events; asking again (1/2)
+07:35:15 INFO    HEK returned no fl events; asking again (2/2)
+07:35:24 INFO    HEK draw 4: 2020-12-27 +60d  0 flares >= M5.0
+07:35:24 INFO    HEK returned no fl events; asking again (1/2)
+07:35:27 INFO    HEK returned no fl events; asking again (2/2)
+07:35:35 INFO    HEK draw 5: 2015-04-13 +60d  0 flares >= M5.0
+07:35:36 INFO    HEK returned no fl events; asking again (1/2)
+07:35:39 INFO    HEK returned no fl events; asking again (2/2)
+07:35:47 INFO    HEK draw 6: 2012-10-27 +60d  0 flares >= M5.0
+07:35:48 INFO    HEK returned no fl events; asking again (1/2)
+07:35:51 INFO    HEK returned no fl events; asking again (2/2)
+07:35:59 INFO    HEK draw 7: 2017-01-01 +60d  0 flares >= M5.0
+07:35:59 INFO    HEK returned no fl events; asking again (1/2)
+07:36:03 INFO    HEK returned no fl events; asking again (2/2)
+07:36:11 INFO    HEK draw 8: 2014-09-29 +60d  0 flares >= M5.0
+07:36:11 INFO    HEK returned no fl events; asking again (1/2)
+07:36:15 INFO    HEK returned no fl events; asking again (2/2)
+07:36:23 INFO    HEK draw 9: 2011-12-25 +60d  0 flares >= M5.0
+07:36:23 INFO    HEK returned no fl events; asking again (1/2)
+07:36:26 INFO    HEK returned no fl events; asking again (2/2)
+07:36:35 INFO    HEK draw 10: 2020-12-21 +60d  0 flares >= M5.0
+07:36:35 INFO    HEK returned no fl events; asking again (1/2)
+07:36:39 INFO    HEK returned no fl events; asking again (2/2)
+07:36:47 INFO    HEK draw 11: 2023-01-22 +60d  0 flares >= M5.0
+07:36:47 INFO    HEK returned no fl events; asking again (1/2)
+07:36:51 INFO    HEK returned no fl events; asking again (2/2)
+07:36:59 INFO    HEK draw 12: 2022-09-11 +60d  0 flares >= M5.0
+07:36:59 WARNING aia_synoptic: nothing to propose: no flares >= M5.0 found in HEK after 12 draws
+07:36:59 INFO    ticket: EUI/HRI 174 Å sequence, 10 s cadence | 2025-10-08T15:30:11 -> 2025-10-08T16:15:11 | {'descriptor': 'eui-hrieuvopn-image', 'stride': 1}
+07:37:01 INFO    SOAR: 270 files, 1579 MB listed
+07:42:22 INFO    downloaded 270/270 files, 1579 MB in 322s
+07:43:22 INFO    de-jitter: {'frames': 270, 'rms_step_px': 0.538, 'total_drift_px': [-10.2, -6.6], 'residual_rms_step_px': 0.148, 'rejected_steps': 0}
+07:43:33 INFO    rendered 1078x1080, 270 frames at 19 fps = 14.2s, 2.5 MB
+07:43:33 INFO    done: High-cadence observation on 8 October 2025, with Solar Orbiter 0.53 au from the Sun. Observing plan: none. HRI EUV 174 Å, 1001″ field of view (381 Mm), one frame every 10 s. 45 minutes of the Sun in 14 seconds.
