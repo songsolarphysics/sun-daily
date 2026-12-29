@@ -1,0 +1,24 @@
+{
+  "source": "eui_hri",
+  "title": "none campaign, seen from 0.53 au",
+  "t_start": "2025-10-08T15:30:11",
+  "t_end": "2025-10-08T16:15:11",
+  "event": {
+    "type": "OBS",
+    "catalog": "Solar Orbiter Archive (SOAR)",
+    "id": "eui_hri:2025-10-08T15:30:00",
+    "start": "2025-10-08T15:30:00",
+    "end": "2025-10-08T17:29:50",
+    "peak": "2025-10-08T15:52:41",
+    "frames_in_archive": 720,
+    "native_cadence_s": 10.0,
+    "soop": "none"
+  },
+  "params": {
+    "descriptor": "eui-hrieuvopn-image",
+    "stride": 1
+  },
+  "reason": "drawn from 435 continuous HRI_EUV sequences in the archive",
+  "date": "2026-12-29",
+  "seed": 20261229
+}
