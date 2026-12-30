@@ -1,26 +1,16 @@
 {
  "ok": true,
- "date": "2026-12-29",
- "seed": 20261229,
- "started": "2026-12-29T07:28:06",
- "source": "eui_hri",
- "title": "none campaign, seen from 0.53 au",
- "finished": "2026-12-29T07:43:33",
+ "date": "2026-12-30",
+ "seed": 20261230,
+ "started": "2026-12-30T06:53:43",
+ "source": "aia_closeup",
+ "title": "Filament eruption",
+ "finished": "2026-12-30T07:03:57",
  "attempts": [
   {
    "source": "aia_closeup",
-   "result": "no ticket",
-   "why": "no events to draw from"
-  },
-  {
-   "source": "aia_synoptic",
-   "result": "no ticket",
-   "why": "no flares >= M5.0 found in HEK after 12 draws"
-  },
-  {
-   "source": "eui_hri",
    "result": "ok",
-   "title": "none campaign, seen from 0.53 au"
+   "title": "Filament eruption"
   }
  ]
 }

@@ -1,0 +1,6 @@
+06:53:43 INFO    sun-daily 0.1.0  date 2026-12-30  seed 20261230  order ['aia_closeup', 'aia_synoptic', 'eui_hri']
+06:53:51 INFO    HEK draw 1: 2014-06-30 +60d  11 FE events
+06:53:51 INFO    ticket: Filament eruption | 2014-07-08T15:45:03 -> 2014-07-08T17:45:03 | {'wavelength': 304, 'cadence_s': 24, 'fov_arcsec': 660.0, 'center_hpc': [-810.0, 161.0], 't_ref': '2014-07-08T17:10:03', 'tracking': True}
+06:53:56 INFO    JSOC: 301 records for aia.lev1_euv_12s 304 Å, exporting 660" cut-outs
+07:03:57 INFO    rendered 1080x1080, 301 frames at 22 fps = 13.7s, 1.6 MB
+07:03:57 INFO    done: Filament eruption, reported from 16:00 to 18:20 UT on 8 July 2014. AIA 304 Å, 660″ field of view (487 Mm), one frame every 24 s. 120 minutes of the Sun in 14 seconds.

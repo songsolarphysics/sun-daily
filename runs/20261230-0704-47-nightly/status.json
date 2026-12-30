@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "date": "2026-12-30",
+ "seed": 20261230,
+ "started": "2026-12-30T06:53:43",
+ "source": "aia_closeup",
+ "title": "Filament eruption",
+ "finished": "2026-12-30T07:03:57",
+ "attempts": [
+  {
+   "source": "aia_closeup",
+   "result": "ok",
+   "title": "Filament eruption"
+  }
+ ]
+}
