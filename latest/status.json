@@ -1,16 +1,16 @@
 {
  "ok": true,
- "date": "2026-12-30",
- "seed": 20261230,
- "started": "2026-12-30T06:53:43",
- "source": "aia_closeup",
- "title": "Filament eruption",
- "finished": "2026-12-30T07:03:57",
+ "date": "2026-12-31",
+ "seed": 20261231,
+ "started": "2026-12-31T06:56:23",
+ "source": "aia_synoptic",
+ "title": "X1.9 flare in AR 13738, full disk",
+ "finished": "2026-12-31T06:56:38",
  "attempts": [
   {
-   "source": "aia_closeup",
+   "source": "aia_synoptic",
    "result": "ok",
-   "title": "Filament eruption"
+   "title": "X1.9 flare in AR 13738, full disk"
   }
  ]
 }

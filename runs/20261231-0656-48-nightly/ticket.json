@@ -1,0 +1,32 @@
+{
+  "source": "aia_synoptic",
+  "title": "X1.9 flare in AR 13738, full disk",
+  "t_start": "2024-07-16T12:46:00",
+  "t_end": "2024-07-16T15:46:00",
+  "event": {
+    "type": "FL",
+    "catalog": "HEK / SSW Latest Events",
+    "id": "SOL2024-07-16T13:11:00L223C095",
+    "start": "2024-07-16T13:11:00",
+    "peak": "2024-07-16T13:26:00",
+    "end": "2024-07-16T13:36:00",
+    "goes_class": "X1.9",
+    "ar": 13738,
+    "hpc_x": 933.4,
+    "hpc_y": -91.0,
+    "hgs_lon": 83.0,
+    "hgs_lat": -5.0,
+    "description": null
+  },
+  "params": {
+    "wavelength": 193,
+    "cadence_s": 120,
+    "center_hpc": [
+      0.0,
+      0.0
+    ]
+  },
+  "reason": "drawn from HEK flares >= M5.0 in a random 60-day window",
+  "date": "2026-12-31",
+  "seed": 20261231
+}
