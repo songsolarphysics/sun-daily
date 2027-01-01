@@ -1,0 +1,6 @@
+07:20:12 INFO    sun-daily 0.1.0  date 2027-01-01  seed 20270101  order ['aia_synoptic', 'aia_closeup', 'eui_hri']
+07:20:13 INFO    HEK draw 1: 2014-06-15 +60d  1 flares >= M5.0
+07:20:13 INFO    ticket: M6.5 flare in AR 12113, full disk | 2014-07-08T15:40:00 -> 2014-07-08T18:40:00 | {'wavelength': 211, 'cadence_s': 120, 'center_hpc': [0.0, 0.0]}
+07:20:22 INFO    downloaded 91/91 files, 105 MB in 10s
+07:20:33 INFO    rendered 1080x1080, 91 frames at 8 fps = 11.4s, 1.2 MB
+07:20:33 INFO    done: M6.5 flare in active region 12113, peaking at 16:20 UT on 8 July 2014. AIA 211 Å, 2458″ field of view (1812 Mm), one frame every 120 s. 180 minutes of the Sun in 11 seconds.

@@ -1,16 +1,16 @@
 {
  "ok": true,
- "date": "2026-12-31",
- "seed": 20261231,
- "started": "2026-12-31T06:56:23",
+ "date": "2027-01-01",
+ "seed": 20270101,
+ "started": "2027-01-01T07:20:12",
  "source": "aia_synoptic",
- "title": "X1.9 flare in AR 13738, full disk",
- "finished": "2026-12-31T06:56:38",
+ "title": "M6.5 flare in AR 12113, full disk",
+ "finished": "2027-01-01T07:20:33",
  "attempts": [
   {
    "source": "aia_synoptic",
    "result": "ok",
-   "title": "X1.9 flare in AR 13738, full disk"
+   "title": "M6.5 flare in AR 12113, full disk"
   }
  ]
 }
