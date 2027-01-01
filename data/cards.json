@@ -1,5 +1,108 @@
 [
  {
+  "id": "2027-01-01",
+  "date": "2027-01-01",
+  "title": "M6.5 flare in AR 12113, full disk",
+  "caption": "M6.5 flare in active region 12113, peaking at 16:20 UT on 8 July 2014. AIA 211 Å, 2458″ field of view (1812 Mm), one frame every 120 s. 180 minutes of the Sun in 11 seconds.",
+  "source": "aia_synoptic",
+  "source_name": "SDO/AIA full disk",
+  "instrument": "SDO/AIA",
+  "label": "AIA 211 Å",
+  "event": {
+   "type": "FL",
+   "catalog": "HEK / SSW Latest Events",
+   "id": "SOL2014-07-08T16:06:00L163C081",
+   "start": "2014-07-08T16:06:00",
+   "peak": "2014-07-08T16:20:00",
+   "end": "2014-07-08T16:30:00",
+   "goes_class": "M6.5",
+   "ar": 12113,
+   "hpc_x": -774.4,
+   "hpc_y": 114.2,
+   "hgs_lon": -56.0,
+   "hgs_lat": 9.0,
+   "description": null
+  },
+  "reason": "drawn from HEK flares >= M5.0 in a random 60-day window",
+  "obs": {
+   "observer": "SDO",
+   "dsun_au": 1.017,
+   "t_start": "2014-07-08T15:40:01",
+   "t_end": "2014-07-08T18:40:01",
+   "frames": 91,
+   "cadence_s": 120.0,
+   "span_min": 180.0,
+   "fov_arcsec": [
+    2457.6,
+    2457.6
+   ],
+   "fov_mm": [
+    1811.9,
+    1811.9
+   ],
+   "km_per_px": 1769.4,
+   "center_hpc": [
+    0.0,
+    0.0
+   ],
+   "roll_deg": 0.0
+  },
+  "clip": {
+   "file": "clips/2027-01-01.mp4",
+   "poster": "posters/2027-01-01.jpg",
+   "width": 1080,
+   "height": 1080,
+   "fps": 8,
+   "duration_s": 11.38,
+   "size_bytes": 1187129,
+   "speedup": 949,
+   "scaling": {
+    "stretch": "asinh",
+    "asinh_a": 0.02,
+    "flare_capped": false,
+    "vmin": -0.0862,
+    "vmax": 1197.8512,
+    "percentiles": [
+     0.5,
+     99.95
+    ],
+    "cmap": "sdoaia211"
+   },
+   "archived": false
+  },
+  "links": {
+   "ads": "https://ui.adsabs.harvard.edu/search/q=full%3A%28%222014%20July%208%22%20OR%20%228%20July%202014%22%20OR%20%22SOL2014-07-08%22%29%20abs%3A%28flare%20OR%20eruption%20OR%20filament%20OR%20jet%29&sort=citation_count%20desc",
+   "solarmonitor": "https://solarmonitor.org/?date=20140708"
+  },
+  "recipe": {
+   "ticket": "tickets/2027-01-01.json",
+   "command": "sundaily fetch 2027-01-01"
+  },
+  "qc": {
+   "frames": 91,
+   "gaps": 0,
+   "longest_gap_s": 120.0,
+   "brightness_jump_median": 0.0005,
+   "brightness_jump_max": 0.009,
+   "nan_fraction_max": 0.0
+  },
+  "notes": {},
+  "pipeline": {
+   "version": "0.1.0",
+   "sha": "c6c55ff",
+   "run_url": "https://github.com/songsolarphysics/sun-daily/actions/runs/53106023379",
+   "generated": "2027-01-01T07:20:33"
+  },
+  "download": {
+   "files": 91,
+   "bytes": 104702400
+  },
+  "timing_s": {
+   "fetch": 10,
+   "process": 10
+  }
+ },
+ {
   "id": "2026-12-31",
   "date": "2026-12-31",
   "title": "X1.9 flare in AR 13738, full disk",
