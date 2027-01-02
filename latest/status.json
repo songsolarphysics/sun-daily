@@ -1,16 +1,16 @@
 {
  "ok": true,
- "date": "2027-01-01",
- "seed": 20270101,
- "started": "2027-01-01T07:20:12",
- "source": "aia_synoptic",
- "title": "M6.5 flare in AR 12113, full disk",
- "finished": "2027-01-01T07:20:33",
+ "date": "2027-01-02",
+ "seed": 20270102,
+ "started": "2027-01-02T06:50:59",
+ "source": "eui_hri",
+ "title": "Polar Observations campaign, seen from 0.33 au",
+ "finished": "2027-01-02T06:53:31",
  "attempts": [
   {
-   "source": "aia_synoptic",
+   "source": "eui_hri",
    "result": "ok",
-   "title": "M6.5 flare in AR 12113, full disk"
+   "title": "Polar Observations campaign, seen from 0.33 au"
   }
  ]
 }
